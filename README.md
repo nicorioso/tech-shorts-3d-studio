@@ -211,7 +211,9 @@ Si falta Blender o FFmpeg, las pruebas que los necesitan se omiten e indican el 
 
 ## Licencia
 
-Este repositorio aún no tiene una licencia definida. Mientras no se publique una, todos los derechos están reservados. Blender, FFmpeg y los modelos de voz tienen sus propias licencias.
+Publicado bajo la [licencia MIT](LICENSE): puedes usarlo, modificarlo y distribuirlo, también con fines comerciales, si conservas el aviso de copyright. Se ofrece sin garantía.
+
+Blender, FFmpeg y los modelos de voz no forman parte del repositorio y tienen sus propias licencias.
 
 ---
 
