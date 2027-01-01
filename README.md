@@ -42,12 +42,13 @@ Los proyectos se pueden pausar y reanudar: si cambias una escena, solo se render
 ## Cómo funciona
 
 ```mermaid
-flowchart LR
-    A[Tema] --> B[Investigación] --> C[Guion] --> D[Storyboard]
-    D --> E[Voz] --> F[Escenas 3D] --> G[Render]
-    G --> H[Audio y subtítulos] --> I[Montaje] --> J[Control de calidad]
-    J -->|corregir| D
-    J --> K[MP4 y paquete de publicación]
+flowchart TD
+    A[Tu tema] --> B[Investigación, guion y storyboard]
+    B --> C[Voz y escenas 3D]
+    C --> D[Render, sonido, subtítulos y montaje]
+    D --> E{Control de calidad}
+    E -->|corregir| B
+    E -->|aprobado| F[MP4 y textos para publicar]
 ```
 
 Claude escribe el contenido y toma las decisiones creativas. Los scripts validan los datos, calculan los tiempos y producen los archivos. El render final siempre se estima antes y espera tu aprobación.
