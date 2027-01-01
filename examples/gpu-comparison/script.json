@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "title": "¿Qué cambia entre una GPU de 8 GB y una de 16 GB?",
+  "hooks": [
+    {
+      "type": "curiosity",
+      "text": "Dos tarjetas con el mismo nombre. Una tiene 8 GB, la otra 16. ¿Qué cambia?",
+      "claims": [
+        "c02"
+      ],
+      "reason": "Situación real de compra."
+    },
+    {
+      "type": "verifiable_fact",
+      "text": "Estas dos tarjetas tienen las mismas unidades de cómputo. Solo una tiene el doble de memoria.",
+      "claims": [
+        "c01",
+        "c02"
+      ],
+      "reason": "Se comprueba en la ficha oficial."
+    },
+    {
+      "type": "debate",
+      "text": "Más VRAM no es más potencia. Y eso confunde a mucha gente.",
+      "reason": "Genera comentarios sin atacar a nadie."
+    }
+  ],
+  "selected_hook": "Dos tarjetas con el mismo nombre. Una tiene 8 GB, la otra 16. ¿Qué cambia?",
+  "beats": [
+    {
+      "id": "b01",
+      "scene": "g1",
+      "section": "hook",
+      "narration": "Dos tarjetas con el mismo nombre. Una tiene 8 GB, la otra 16. ¿Qué cambia?",
+      "visual": "Dos tarjetas idénticas, una sobre otra",
+      "camera": "Órbita",
+      "animation": "reveal + label",
+      "on_screen_text": "¿8 GB o 16 GB?",
+      "emphasis": [
+        "8",
+        "16"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        },
+        {
+          "name": "impact",
+          "at": 1.0
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "scene": "g2",
+      "section": "problem",
+      "narration": "Un caso real: la RX 9060 XT. AMD publica ambas versiones con 32 unidades de cómputo y el mismo bus de memoria.",
+      "visual": "La tarjeta se abre y se ilumina el chip",
+      "camera": "Órbita",
+      "animation": "move + highlight",
+      "on_screen_text": "32 unidades / en ambas",
+      "emphasis": [
+        "32",
+        "mismo"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.2
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "scene": "g2",
+      "section": "development",
+      "narration": "El motor que calcula la imagen es el mismo. Cambia el espacio que tiene para trabajar.",
+      "visual": "El chip queda iluminado",
+      "camera": "Órbita",
+      "animation": "highlight",
+      "on_screen_text": "Mismo motor",
+      "emphasis": [
+        "motor",
+        "espacio"
+      ],
+      "sfx": [
+        {
+          "name": "tick",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b04",
+      "scene": "g3",
+      "section": "development",
+      "narration": "Ese espacio es la VRAM: ahí viven las texturas, la geometría y la imagen que se está armando.",
+      "visual": "Los chips de memoria se iluminan",
+      "camera": "Detalle",
+      "animation": "highlight",
+      "on_screen_text": "VRAM",
+      "emphasis": [
+        "VRAM"
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": []
+    },
+    {
+      "id": "b05",
+      "scene": "g4",
+      "section": "development",
+      "narration": "Si todo cabe en 8 GB, tener 16 no la hace más rápida por sí solo.",
+      "visual": "Dos barras de capacidad",
+      "camera": "Fija con leve giro",
+      "animation": "bar_chart",
+      "on_screen_text": "Capacidad, / no velocidad",
+      "emphasis": [
+        "cabe"
+      ],
+      "sfx": [
+        {
+          "name": "tick",
+          "at": 0.4
+        },
+        {
+          "name": "tick",
+          "at": 0.8
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c05",
+        "c02"
+      ]
+    },
+    {
+      "id": "b06",
+      "scene": "g5",
+      "section": "reveal",
+      "narration": "¿Y si no cabe? Una parte puede terminar en la RAM del computador, un camino más largo.",
+      "visual": "Datos que van y vuelven entre la tarjeta y la RAM",
+      "camera": "Órbita",
+      "animation": "data_flow",
+      "on_screen_text": "¿Y si no cabe?",
+      "emphasis": [
+        "no",
+        "RAM"
+      ],
+      "sfx": [
+        {
+          "name": "riser",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c03"
+      ],
+      "edit_notes": "Visualización conceptual."
+    },
+    {
+      "id": "b07",
+      "scene": "g5",
+      "section": "development",
+      "narration": "Microsoft advierte que el recurso equivocado ahí puede afectar gravemente los cuadros por segundo.",
+      "visual": "Continúa el intercambio",
+      "camera": "Órbita",
+      "animation": "data_flow",
+      "on_screen_text": "Ahí se nota",
+      "emphasis": [
+        "gravemente"
+      ],
+      "sfx": [
+        {
+          "name": "data",
+          "at": 0.3
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b08",
+      "scene": "g6",
+      "section": "payoff",
+      "narration": "Entonces, ¿cuál elegir? Depende de tus juegos, la resolución y las texturas. Y el resto del equipo también cuenta.",
+      "visual": "Un escritorio completo",
+      "camera": "Acercamiento",
+      "animation": "turntable",
+      "on_screen_text": "Juegos · resolución / texturas",
+      "emphasis": [
+        "juegos",
+        "resolución",
+        "texturas"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_soft",
+          "at": 0
+        }
+      ],
+      "music": "ambient",
+      "claims": []
+    },
+    {
+      "id": "b09",
+      "scene": "g7",
+      "section": "close",
+      "narration": "Más VRAM no es más potencia. Es más espacio antes de quedarte sin él.",
+      "visual": "Las dos tarjetas juntas de nuevo",
+      "camera": "Alejamiento",
+      "animation": "reveal",
+      "on_screen_text": "Más espacio, / no más potencia",
+      "emphasis": [
+        "espacio"
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": []
+    },
+    {
+      "id": "b10",
+      "scene": "g7",
+      "section": "cta",
+      "narration": "¿Cuánta VRAM usa tu juego favorito?",
+      "visual": "Plano final",
+      "camera": "Alejamiento",
+      "animation": "",
+      "on_screen_text": "",
+      "emphasis": [
+        "VRAM"
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": []
+    }
+  ],
+  "editorial_notes": [
+    "No se dan cuadros por segundo: haría falta una prueba independiente con resolución, ajustes, procesador y controlador.",
+    "b04 es una definición general, sin cifra."
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "qa-findings",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "kind",
+    "findings"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "kind": {
+      "enum": [
+        "video",
+        "audio",
+        "timeline",
+        "captions",
+        "visual"
+      ]
+    },
+    "reviewed": {
+      "type": "boolean"
+    },
+    "reviewer": {
+      "type": "string"
+    },
+    "target_sha256": {
+      "type": "string"
+    },
+    "frames_reviewed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "metrics": {
+      "type": "object"
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "severity",
+          "timecode",
+          "scene",
+          "problem",
+          "evidence",
+          "solution",
+          "status"
+        ],
+        "properties": {
+          "severity": {
+            "enum": [
+              "BLOCKER",
+              "ERROR",
+              "WARNING",
+              "INFO",
+              "NOT_CHECKED"
+            ]
+          },
+          "timecode": {
+            "type": "string"
+          },
+          "scene": {
+            "type": "string"
+          },
+          "check": {
+            "type": "string"
+          },
+          "problem": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "solution": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "fixed",
+              "accepted",
+              "intentional"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

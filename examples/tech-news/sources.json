@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "topic": "Avance del estándar DDR6",
+  "web_access": true,
+  "notes": "Noticia comprobada el 2026-12-31 en el comunicado de JEDEC. Repite la investigación antes de producirla: el estándar sigue en desarrollo.",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "JEDEC presentó el 18 de noviembre de 2026 un avance de DDR6, que sigue en desarrollo.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "JEDEC Previews Next-Generation DDR6 DRAM",
+          "url": "https://www.jedec.org/news/pressreleases/jedec%C2%AE-previews-next-generation-ddr6-dram-higher-performance-greater-capacity",
+          "publisher": "JEDEC",
+          "published": "2026-11-18",
+          "accessed": "2026-12-31",
+          "tier": "official_statement"
+        },
+        {
+          "title": "JEDEC Previews Next-Generation DDR6 DRAM",
+          "url": "https://www.techpowerup.com/354995/jedec-previews-next-generation-ddr6-dram",
+          "publisher": "TechPowerUp",
+          "published": "2026-11-18",
+          "accessed": "2026-12-31",
+          "tier": "tech_media"
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "claim": "El plan contempla módulos DDR6 de 74 mm de largo frente a 133 mm en DDR5.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "JEDEC Previews Next-Generation DDR6 DRAM",
+          "url": "https://www.jedec.org/news/pressreleases/jedec%C2%AE-previews-next-generation-ddr6-dram-higher-performance-greater-capacity",
+          "publisher": "JEDEC",
+          "published": "2026-11-18",
+          "accessed": "2026-12-31",
+          "tier": "official_statement"
+        }
+      ],
+      "context": "Es lo que anuncia JEDEC, no un producto medido.",
+      "limitations": "Sujeto a cambios; el comunicado lo presenta junto a la densidad de memoria del sistema y cita varios formatos posibles."
+    },
+    {
+      "id": "c03",
+      "claim": "Los RDIMM DDR6 empezarían en 12.8 GT/s, frente a los 9.2 GT/s de DDR5.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "JEDEC Previews Next-Generation DDR6 DRAM",
+          "url": "https://www.jedec.org/news/pressreleases/jedec%C2%AE-previews-next-generation-ddr6-dram-higher-performance-greater-capacity",
+          "publisher": "JEDEC",
+          "published": "2026-11-18",
+          "accessed": "2026-12-31",
+          "tier": "official_statement"
+        }
+      ],
+      "context": "RDIMM: módulos para servidores.",
+      "limitations": "JEDEC aclara que el ancho de banda no equivale a la misma mejora en las aplicaciones."
+    },
+    {
+      "id": "c04",
+      "claim": "Las características reflejan planes, no un estándar final, y pueden cambiar.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "JEDEC Previews Next-Generation DDR6 DRAM",
+          "url": "https://www.jedec.org/news/pressreleases/jedec%C2%AE-previews-next-generation-ddr6-dram-higher-performance-greater-capacity",
+          "publisher": "JEDEC",
+          "published": "2026-11-18",
+          "accessed": "2026-12-31",
+          "tier": "official_statement"
+        }
+      ]
+    }
+  ]
+}

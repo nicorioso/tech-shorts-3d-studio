@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "slug": "mi-video",
+  "topic": "Tema del video",
+  "created_at": "2026-12-31T12:00:00-06:00",
+  "mode": "full",
+  "series": null,
+  "config": {
+    "style": "tech-cinematic",
+    "video": {
+      "duration_seconds": 45
+    },
+    "voice": {
+      "engine": "auto"
+    },
+    "audio": {
+      "music_gain_db": -19
+    }
+  },
+  "notes": ""
+}

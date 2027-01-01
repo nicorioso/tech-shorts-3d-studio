@@ -1,0 +1,38 @@
+{
+  "_ayuda": "Cada paso se aplica solo si se cumple 'when' sobre la medición de la toma; el informe dice qué se aplicó, qué se omitió y por qué. loudness es el de la voz sola: la mezcla final del video se normaliza aparte a -14 LUFS.",
+  "loudness": {"target_lufs": -18, "true_peak_db": -1.5},
+  "presets": {
+    "none": {"steps": []},
+    "clean": {"steps": [
+      {"type": "highpass", "hz": 70},
+      {"type": "deesser", "intensity": 0.35, "when": {"sibilance_above_db": -7}},
+      {"type": "compressor", "threshold_db": -20, "ratio": 2, "attack_ms": 12, "release_ms": 140, "when": {"dynamic_range_above_db": 14}}
+    ]},
+    "legacy": {"steps": [
+      {"type": "highpass", "hz": 75},
+      {"type": "eq", "hz": 320, "q": 1.1, "gain_db": -2},
+      {"type": "eq", "hz": 2800, "q": 1.0, "gain_db": 2},
+      {"type": "compressor", "threshold_db": -20, "ratio": 2, "attack_ms": 10, "release_ms": 120, "when": {"dynamic_range_above_db": 14}}
+    ]},
+    "neo": {"steps": [
+      {"type": "highpass", "hz": 75},
+      {"type": "deesser", "intensity": 0.35, "when": {"sibilance_above_db": -7}},
+      {"type": "eq", "hz": 3200, "q": 0.9, "gain_db": 1.5},
+      {"type": "compressor", "threshold_db": -21, "ratio": 2.5, "attack_ms": 8, "release_ms": 110},
+      {"type": "saturation", "amount": 0.12}
+    ]},
+    "presence": {"steps": [
+      {"type": "highpass", "hz": 55},
+      {"type": "eq", "hz": 130, "q": 0.9, "gain_db": 1.5},
+      {"type": "eq", "hz": 3000, "q": 0.9, "gain_db": 1.2},
+      {"type": "deesser", "intensity": 0.35, "when": {"sibilance_above_db": -7}},
+      {"type": "compressor", "threshold_db": -21, "ratio": 2.2, "attack_ms": 15, "release_ms": 160}
+    ]},
+    "punchy": {"steps": [
+      {"type": "highpass", "hz": 80},
+      {"type": "eq", "hz": 3500, "q": 0.9, "gain_db": 1.5},
+      {"type": "deesser", "intensity": 0.4, "when": {"sibilance_above_db": -7}},
+      {"type": "compressor", "threshold_db": -22, "ratio": 3, "attack_ms": 6, "release_ms": 90}
+    ]}
+  }
+}

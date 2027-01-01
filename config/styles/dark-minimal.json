@@ -1,0 +1,14 @@
+{
+  "extends": "tech-cinematic",
+  "name": "dark-minimal",
+  "label": "Dark Minimal",
+  "schema_version": 1,
+  "palette": {"background": "#121215", "floor": "#121215", "primary": "#3E3E46", "secondary": "#8A8A94", "accent": "#7CFF6B", "accent2": "#FFFFFF", "text": "#FFFFFF", "pcb": "#16241C", "metal": "#9A9AA4", "plastic": "#26262C"},
+  "materials": {"roughness_scale": 1.15, "metallic_scale": 0.9, "emission_strength": 1.2, "bump": 0.0},
+  "lighting": {"preset": "studio_rim", "key": 0.8, "fill": 0.35, "rim": 1.2, "world": 0.5, "softboxes": 1.1, "temperature_key": "#FFFFFF", "temperature_rim": "#FFFFFF"},
+  "background": {"type": "flat", "reflective": false, "horizon_glow": 0.0},
+  "animation": {"ease": "ease_in_out_quint", "explode_distance": 0.9, "stagger": 0.06},
+  "camera": {"lens": 70, "fstop": 8, "margin": 0.78, "elevation": 10, "azimuth": 20},
+  "subtitles": {"highlight": "#7CFF6B", "outline_color": "#000000", "outline": 4, "shadow": 0},
+  "view": {"transform": "AgX", "look": "AgX - Punchy", "exposure": 0.8}
+}

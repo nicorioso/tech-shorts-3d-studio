@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "title": "Prueba sintética",
+  "hooks": [
+    {"type": "curiosity", "text": "¿Qué hay dentro?"},
+    {"type": "verifiable_fact", "text": "Un módulo tiene chips.", "claims": ["c01"]},
+    {"type": "debate", "text": "¿Importa la marca?"}
+  ],
+  "selected_hook": "¿Qué hay dentro?",
+  "beats": [
+    {"id": "b1", "scene": "e1", "section": "hook", "narration": "¿Qué hay dentro?", "visual": "Módulo", "on_screen_text": "¿Qué hay dentro?", "sfx": [{"name": "click", "at": 0.1}], "emphasis": ["dentro"]},
+    {"id": "b2", "scene": "e1", "section": "development", "narration": "Chips y contactos.", "visual": "Giro"},
+    {"id": "b3", "scene": "e2", "section": "close", "narration": "Eso es todo.", "visual": "Procesador"}
+  ]
+}

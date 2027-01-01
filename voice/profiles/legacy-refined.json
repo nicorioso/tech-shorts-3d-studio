@@ -1,0 +1,6 @@
+{
+  "id": "legacy-refined", "name": "A · Legacy Refined", "engine": "windows", "model": "Microsoft Raul",
+  "summary": "La voz Raul original, dirigida con SSML: pregunta que sube, remates que caen, énfasis y pausas cortas. Conserva el carácter robótico.",
+  "direction": {"rate": 1.03, "pitch_percent": 0, "emphasis_pitch_percent": 22, "emphasis_rate": 0.93, "question_rise_percent": 110, "punch_fall_percent": -14},
+  "emphasis_db": 1.2, "follow_intent": 1.0, "cadence": {"question_st": 5, "statement_st": -5, "limit_st": 7}, "preset": "legacy"
+}

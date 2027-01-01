@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "draft":     {"width": 360,  "height": 640,  "engine": "eevee", "samples": 8,   "raytracing": false, "motion_blur": false, "depth_of_field": false, "detail": "low",    "cycles_samples": 24,  "denoise": true, "crf": 24, "encoder_preset": "veryfast", "requires_authorization": false, "output": "previews"},
+    "preview":   {"width": 540,  "height": 960,  "engine": "eevee", "samples": 24,  "raytracing": true,  "motion_blur": false, "depth_of_field": true,  "detail": "medium", "cycles_samples": 48,  "denoise": true, "crf": 21, "encoder_preset": "fast",     "requires_authorization": false, "output": "previews"},
+    "final":     {"width": 1080, "height": 1920, "engine": "eevee", "samples": 64,  "raytracing": true,  "motion_blur": true,  "depth_of_field": true,  "detail": "high",   "cycles_samples": 128, "denoise": true, "crf": 18, "encoder_preset": "medium",   "requires_authorization": true,  "output": "exports"},
+    "cinematic": {"width": 1080, "height": 1920, "engine": "cycles","samples": 128, "raytracing": true,  "motion_blur": true,  "depth_of_field": true,  "detail": "high",   "cycles_samples": 256, "denoise": true, "crf": 16, "encoder_preset": "slow",     "requires_authorization": true,  "output": "exports"}
+  }
+}

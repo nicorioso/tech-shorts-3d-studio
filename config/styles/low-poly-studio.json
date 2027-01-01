@@ -1,0 +1,14 @@
+{
+  "extends": "tech-cinematic",
+  "name": "low-poly-studio",
+  "label": "Low Poly Studio",
+  "schema_version": 1,
+  "palette": {"background": "#F3C9A5", "floor": "#F3C9A5", "primary": "#3D405B", "secondary": "#81B29A", "accent": "#E07A5F", "accent2": "#F2CC8F", "text": "#FFFFFF", "pcb": "#3A7D5C", "metal": "#C9CFD8", "plastic": "#3D405B"},
+  "materials": {"flat_shading": true, "roughness_scale": 1.6, "metallic_scale": 0.15, "emission_strength": 0.9, "bump": 0.0},
+  "lighting": {"preset": "soft_day", "key": 1.1, "fill": 0.8, "rim": 0.35, "world": 0.9, "softboxes": 0.3, "temperature_key": "#FFF6E8", "temperature_rim": "#FFFFFF"},
+  "background": {"type": "studio_floor", "reflective": false, "horizon_glow": 0.0},
+  "animation": {"ease": "ease_out_back", "explode_distance": 0.9, "stagger": 0.1},
+  "camera": {"lens": 50, "fstop": 11, "elevation": 22, "azimuth": 32},
+  "subtitles": {"highlight": "#F2CC8F", "outline_color": "#2B2D42", "outline": 6, "shadow": 0},
+  "view": {"transform": "Standard", "look": "None", "exposure": -0.3}
+}

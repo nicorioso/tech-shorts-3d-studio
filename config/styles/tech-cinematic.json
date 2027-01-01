@@ -1,0 +1,15 @@
+{
+  "name": "tech-cinematic",
+  "label": "Tech Cinematic",
+  "schema_version": 1,
+  "palette": {"background": "#0D1220", "floor": "#131A29", "primary": "#434C5E", "secondary": "#8C96A8", "accent": "#19D3FF", "accent2": "#FF5A3C", "text": "#FFFFFF", "pcb": "#0B2A22", "metal": "#AEB6C2", "plastic": "#222836"},
+  "typography": {"caption": ["Segoe UI Black", "Montserrat Black", "Inter", "DejaVu Sans", "Arial"], "title": ["Segoe UI Black", "Montserrat Black", "Inter", "DejaVu Sans", "Arial"]},
+  "materials": {"flat_shading": false, "roughness_scale": 1.0, "metallic_scale": 1.0, "emission_strength": 1.7, "bump": 0.25},
+  "lighting": {"preset": "studio_rim", "key": 0.9, "fill": 0.4, "rim": 1.6, "world": 0.6, "softboxes": 1.5, "temperature_key": "#FFF2E4", "temperature_rim": "#9FDCFF"},
+  "background": {"type": "studio_floor", "reflective": true, "horizon_glow": 0.1},
+  "animation": {"ease": "ease_in_out_cubic", "explode_distance": 1.0, "stagger": 0.08},
+  "camera": {"lens": 65, "fstop": 4.0, "margin": 0.84, "subject_offset_y": 0.045, "elevation": 14, "azimuth": 24},
+  "subtitles": {"size": 72, "color": "#FFFFFF", "highlight": "#19D3FF", "outline_color": "#05070B", "outline": 5, "shadow": 2, "uppercase": false, "position": "lower", "pop": true},
+  "titles": {"size": 92, "color": "#FFFFFF", "outline": 6, "position": "upper"},
+  "view": {"transform": "AgX", "look": "AgX - Punchy", "exposure": 1.0}
+}

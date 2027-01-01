@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "platforms": {
+    "tiktok": {
+      "titles": [
+        "¿Para qué sirve la RAM si ya tienes disco?",
+        "La RAM explicada como una mesa de trabajo",
+        "Por qué tu PC necesita RAM",
+        "Esto hace la RAM cuando abres un programa",
+        "RAM y SSD: no hacen lo mismo"
+      ],
+      "recommended_title": "¿Para qué sirve la RAM si ya tienes disco?",
+      "short_description": "El disco guarda. La RAM trabaja. Así se reparten la tarea.",
+      "long_description": "El SSD conserva tus archivos; la RAM tiene a mano lo que estás usando. Cuando se llena, el sistema mueve parte al disco.",
+      "hashtags": [
+        "#RAM",
+        "#hardware",
+        "#PC",
+        "#tecnologia",
+        "#aprendeentiktok"
+      ],
+      "keywords": [
+        "memoria RAM",
+        "para qué sirve la RAM",
+        "SSD y RAM",
+        "hardware explicado"
+      ],
+      "pinned_comment": "¿Cuánta RAM tiene tu equipo y te alcanza?",
+      "cta": "Cuéntame cuánta RAM tiene tu equipo.",
+      "alt_text": "Animación 3D vertical de un módulo de memoria RAM, una unidad SSD y un procesador intercambiando luz que representa datos.",
+      "covers": [
+        {
+          "text": "¿PARA QUÉ SIRVE LA RAM?",
+          "concept": "Módulo armado en primer plano",
+          "time": 3.0
+        },
+        {
+          "text": "TU MESA DE TRABAJO",
+          "concept": "Datos entre SSD, RAM y procesador",
+          "time": 20.0
+        },
+        {
+          "text": "AL APAGAR, SE BORRA",
+          "concept": "Chips apagándose",
+          "time": 32.0
+        }
+      ]
+    },
+    "shorts": {
+      "titles": [
+        "¿Por qué tu computador necesita memoria RAM?",
+        "RAM y SSD: la diferencia en 45 segundos",
+        "Qué hace la RAM cuando abres un programa",
+        "La memoria RAM explicada en 3D",
+        "Por qué la RAM se borra al apagar"
+      ],
+      "recommended_title": "¿Por qué tu computador necesita memoria RAM?",
+      "short_description": "Qué hace la memoria RAM y por qué el SSD no la reemplaza.",
+      "long_description": "El SSD conserva tus datos sin energía y la RAM ofrece acceso más rápido a lo que usas ahora. Animación 3D conceptual: no representa velocidades reales.",
+      "hashtags": [
+        "#RAM",
+        "#Hardware",
+        "#PC",
+        "#Tecnologia",
+        "#Shorts"
+      ],
+      "keywords": [
+        "memoria RAM",
+        "para qué sirve la RAM",
+        "SSD y RAM",
+        "hardware explicado"
+      ],
+      "pinned_comment": "¿Qué componente quieres ver en 3D la próxima vez?",
+      "cta": null,
+      "alt_text": "Animación 3D vertical de un módulo de memoria RAM, una unidad SSD y un procesador intercambiando luz que representa datos.",
+      "covers": [
+        {
+          "text": "¿PARA QUÉ SIRVE LA RAM?",
+          "concept": "Módulo armado en primer plano",
+          "time": 3.0
+        },
+        {
+          "text": "TU MESA DE TRABAJO",
+          "concept": "Datos entre SSD, RAM y procesador",
+          "time": 20.0
+        },
+        {
+          "text": "AL APAGAR, SE BORRA",
+          "concept": "Chips apagándose",
+          "time": 32.0
+        }
+      ]
+    },
+    "reels": {
+      "titles": [
+        "El disco recuerda. La RAM trabaja.",
+        "¿Para qué quiere RAM tu computador?",
+        "Tu RAM es una mesa de trabajo",
+        "Lo que pasa al abrir un programa",
+        "RAM y SSD, explicados en 3D"
+      ],
+      "recommended_title": "El disco recuerda. La RAM trabaja.",
+      "short_description": "Una guarda. La otra trabaja.",
+      "long_description": "La forma más simple de entender la RAM: una mesa donde tu computador pone lo que está usando.",
+      "hashtags": [
+        "#RAM",
+        "#hardware",
+        "#PC",
+        "#tecnologia",
+        "#3D"
+      ],
+      "keywords": [
+        "memoria RAM",
+        "para qué sirve la RAM",
+        "SSD y RAM",
+        "hardware explicado"
+      ],
+      "pinned_comment": "Guárdalo para cuando alguien te pregunte qué es la RAM.",
+      "cta": "Guárdalo para después.",
+      "alt_text": "Animación 3D vertical de un módulo de memoria RAM, una unidad SSD y un procesador intercambiando luz que representa datos.",
+      "covers": [
+        {
+          "text": "¿PARA QUÉ SIRVE LA RAM?",
+          "concept": "Módulo armado en primer plano",
+          "time": 3.0
+        },
+        {
+          "text": "TU MESA DE TRABAJO",
+          "concept": "Datos entre SSD, RAM y procesador",
+          "time": 20.0
+        },
+        {
+          "text": "AL APAGAR, SE BORRA",
+          "concept": "Chips apagándose",
+          "time": 32.0
+        }
+      ]
+    }
+  },
+  "credits": [
+    "Modelos 3D procedurales estilizados, generados con la skill",
+    "Música y efectos sintetizados localmente",
+    "Voz sintética de Windows"
+  ],
+  "sources": [
+    "What is the difference between memory and storage? — https://www.kingston.com/en/blog/pc-performance/difference-between-memory-storage",
+    "How memory and storage work — https://www.redhat.com/en/blog/memory-and-storage",
+    "Working Set — Win32 apps — https://learn.microsoft.com/en-us/windows/win32/memory/working-set"
+  ]
+}

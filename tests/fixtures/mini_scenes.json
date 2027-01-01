@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "fps": 30,
+  "style": "low-poly-studio",
+  "scenes": [
+    {"id": "e1", "objective": "Mostrar un módulo", "start_frame": 0, "end_frame": 1,
+     "assets": [{"id": "ram", "generator": "ram", "params": {"chips": 2, "contacts": 20, "double_sided": false}}],
+     "camera": {"moves": [{"type": "orbit", "degrees": 30}]},
+     "animations": [{"type": "highlight", "target": "ram/chips", "from": 0.2, "to": 0.9}],
+     "transition_out": {"type": "crossfade", "seconds": 0.2}, "acceptance": ["El módulo se ve completo"]},
+    {"id": "e2", "objective": "Mostrar un procesador", "start_frame": 0, "end_frame": 1,
+     "assets": [{"id": "cpu", "generator": "cpu", "params": {"contacts": 8}}],
+     "camera": {"moves": [{"type": "dolly_in", "factor": 0.9}]},
+     "transition_out": {"type": "cut"}, "acceptance": ["El procesador se ve completo"]}
+  ]
+}

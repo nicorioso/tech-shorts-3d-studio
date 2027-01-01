@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "fps": 30,
+  "style": "tech-cinematic",
+  "scenes": [
+    {
+      "id": "n1",
+      "objective": "Mostrar el cambio de tamaño",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "nuevo",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            32
+          ],
+          "params": {
+            "length": 74,
+            "chips": 4,
+            "label": "DDR6",
+            "notch": 0.45
+          }
+        },
+        {
+          "id": "actual",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            -32
+          ],
+          "params": {
+            "length": 133.35,
+            "label": "DDR5"
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": -26,
+        "elevation": 12,
+        "moves": [
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 34
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "reveal",
+          "target": "nuevo",
+          "from": 0.12,
+          "to": 0.5
+        }
+      ],
+      "transition_out": {
+        "type": "crossfade",
+        "seconds": 0.25
+      },
+      "acceptance": [
+        "La diferencia de longitud se aprecia al instante"
+      ],
+      "on_screen_text": [
+        "DDR6"
+      ],
+      "sfx": [
+        "whoosh",
+        "impact"
+      ]
+    },
+    {
+      "id": "n2",
+      "objective": "Presentar la fuente de la noticia",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "nuevo",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 74,
+            "chips": 4,
+            "label": "DDR6",
+            "notch": 0.45
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": 24,
+        "elevation": 12,
+        "moves": [
+          {
+            "type": "dolly_in",
+            "from": 0,
+            "to": 1,
+            "factor": 0.82
+          },
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": -40
+          }
+        ]
+      },
+      "animations": [],
+      "transition_out": {
+        "type": "cut"
+      },
+      "acceptance": [
+        "El módulo se ve completo y nítido"
+      ],
+      "on_screen_text": [
+        "Avance de JEDEC, nov. 2026"
+      ],
+      "sfx": [
+        "whoosh_soft"
+      ]
+    },
+    {
+      "id": "n3",
+      "objective": "Comparar longitudes",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "nuevo",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            30
+          ],
+          "params": {
+            "length": 74,
+            "chips": 4,
+            "label": "DDR6",
+            "notch": 0.45
+          }
+        },
+        {
+          "id": "actual",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            -42
+          ],
+          "params": {
+            "length": 133.35,
+            "label": "DDR5"
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": -6,
+        "elevation": 6,
+        "moves": [
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 12
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "label",
+          "target": "actual",
+          "from": 0.12,
+          "to": 1,
+          "params": {
+            "text": "133 mm",
+            "offset_mm": [
+              0,
+              -4,
+              33
+            ]
+          }
+        },
+        {
+          "type": "label",
+          "target": "nuevo",
+          "from": 0.45,
+          "to": 1,
+          "params": {
+            "text": "74 mm",
+            "offset_mm": [
+              0,
+              -4,
+              33
+            ]
+          }
+        }
+      ],
+      "transition_out": {
+        "type": "crossfade",
+        "seconds": 0.25
+      },
+      "acceptance": [
+        "Cada medida se asocia a su módulo",
+        "Las etiquetas no chocan con los subtítulos"
+      ],
+      "on_screen_text": [
+        "133 mm → 74 mm"
+      ],
+      "sfx": [
+        "tick"
+      ]
+    },
+    {
+      "id": "n4",
+      "objective": "Comparar velocidades anunciadas",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "bars",
+          "generator": "bar_chart",
+          "position_mm": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "values": [
+              {
+                "label": "DDR5",
+                "value": 9.2
+              },
+              {
+                "label": "DDR6",
+                "value": 12.8
+              }
+            ],
+            "unit": " GT/s",
+            "decimals": 1,
+            "data_source": "JEDEC, 18 nov. 2026 (RDIMM, plan)"
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": -12,
+        "elevation": 8,
+        "moves": [
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 22
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "bar_chart",
+          "target": "bars",
+          "from": 0.05,
+          "to": 0.5
+        }
+      ],
+      "transition_out": {
+        "type": "crossfade",
+        "seconds": 0.25
+      },
+      "acceptance": [
+        "Las barras parten de cero y respetan la proporción"
+      ],
+      "on_screen_text": [
+        "Más datos por segundo"
+      ],
+      "sfx": [
+        "riser"
+      ]
+    },
+    {
+      "id": "n5",
+      "objective": "Aclarar que es un plan",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "nuevo",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "length": 74,
+            "chips": 4,
+            "label": "DDR6",
+            "notch": 0.45
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": -34,
+        "elevation": 16,
+        "moves": [
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 48
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "explode",
+          "target": "nuevo",
+          "from": 0.03,
+          "to": 0.35
+        }
+      ],
+      "transition_out": {
+        "type": "cut"
+      },
+      "acceptance": [
+        "Las piezas separadas se distinguen",
+        "El cierre enlaza con el inicio"
+      ],
+      "on_screen_text": [
+        "Aún no es final"
+      ],
+      "sfx": [
+        "whoosh",
+        "impact"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "fps": 30,
+  "style": "technical-explainer",
+  "scenes": [
+    {
+      "id": "s1",
+      "objective": "Presentar la RAM y abrir la pregunta",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "ram",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "azimuth": -28,
+        "elevation": 14,
+        "moves": [
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 34
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "assemble",
+          "target": "ram",
+          "from": 0,
+          "to": 0.62
+        }
+      ],
+      "transition_out": {
+        "type": "crossfade",
+        "seconds": 0.3
+      },
+      "acceptance": [
+        "El módulo termina armado y centrado",
+        "El título no tapa el módulo"
+      ],
+      "on_screen_text": [
+        "¿Para qué sirve la RAM?"
+      ],
+      "sfx": [
+        "whoosh",
+        "impact"
+      ]
+    },
+    {
+      "id": "s2",
+      "objective": "Mostrar que el SSD guarda los datos",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "ssd",
+          "generator": "ssd",
+          "position_mm": [
+            0,
+            0,
+            0
+          ],
+          "rotation_deg": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "azimuth": 18,
+        "elevation": 10,
+        "moves": [
+          {
+            "type": "dolly_in",
+            "from": 0,
+            "to": 1,
+            "factor": 0.84
+          },
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": -26
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "highlight",
+          "target": "ssd/nand*",
+          "from": 0.35,
+          "to": 0.95,
+          "params": {
+            "color": "accent2",
+            "pulses": 3
+          }
+        }
+      ],
+      "transition_out": {
+        "type": "cut"
+      },
+      "acceptance": [
+        "Se reconoce una unidad M.2",
+        "Los chips NAND se iluminan de forma legible"
+      ],
+      "on_screen_text": [
+        "Guardar ≠ trabajar"
+      ],
+      "sfx": [
+        "pop",
+        "tick"
+      ]
+    },
+    {
+      "id": "s3",
+      "objective": "Explicar el recorrido de los datos",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "cpu",
+          "generator": "cpu",
+          "position_mm": [
+            0,
+            0,
+            52
+          ],
+          "rotation_deg": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "ram",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "ssd",
+          "generator": "ssd",
+          "position_mm": [
+            0,
+            0,
+            -44
+          ],
+          "rotation_deg": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "azimuth": -16,
+        "elevation": 8,
+        "moves": [
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 26
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "data_flow",
+          "targets": [
+            "ssd",
+            "ram"
+          ],
+          "from": 0.06,
+          "to": 0.62,
+          "params": {
+            "count": 26
+          }
+        },
+        {
+          "type": "data_flow",
+          "targets": [
+            "ram",
+            "cpu"
+          ],
+          "from": 0.46,
+          "to": 1,
+          "params": {
+            "count": 34,
+            "bidirectional": true
+          }
+        }
+      ],
+      "transition_out": {
+        "type": "crossfade",
+        "seconds": 0.3
+      },
+      "acceptance": [
+        "Se distingue de abajo arriba: SSD, RAM y procesador",
+        "El flujo sube del SSD a la RAM antes de llegar al procesador"
+      ],
+      "conceptual": true,
+      "on_screen_text": [
+        "Del SSD a la RAM",
+        "RAM: tu mesa de trabajo"
+      ],
+      "sfx": [
+        "data"
+      ]
+    },
+    {
+      "id": "s4",
+      "objective": "Mostrar qué ocurre al llenarse",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "ram",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            34
+          ],
+          "params": {
+            "heatspreader": false
+          }
+        },
+        {
+          "id": "ssd",
+          "generator": "ssd",
+          "position_mm": [
+            0,
+            0,
+            -34
+          ],
+          "rotation_deg": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "azimuth": 14,
+        "elevation": 8,
+        "moves": [
+          {
+            "type": "dolly_in",
+            "from": 0,
+            "to": 1,
+            "factor": 0.88
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "highlight",
+          "target": "ram/chip*",
+          "from": 0.02,
+          "to": 0.98,
+          "params": {
+            "color": "#FF4D3D",
+            "hold": true,
+            "pulses": 3
+          }
+        },
+        {
+          "type": "data_flow",
+          "targets": [
+            "ram",
+            "ssd"
+          ],
+          "from": 0.4,
+          "to": 1,
+          "params": {
+            "color": "#FF8A4C",
+            "count": 22
+          }
+        }
+      ],
+      "transition_out": {
+        "type": "cut"
+      },
+      "acceptance": [
+        "El rojo se percibe como saturación, no como avería",
+        "El flujo baja hacia el SSD"
+      ],
+      "conceptual": true,
+      "on_screen_text": [
+        "Mesa llena"
+      ],
+      "sfx": [
+        "riser"
+      ]
+    },
+    {
+      "id": "s5",
+      "objective": "Mostrar que la RAM es volátil",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "ram",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "heatspreader": false
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": -22,
+        "elevation": 12,
+        "moves": [
+          {
+            "type": "dolly_in",
+            "from": 0,
+            "to": 1,
+            "factor": 0.8
+          },
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 18
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "highlight",
+          "target": "ram/chip*",
+          "from": 0,
+          "to": 0.55,
+          "params": {
+            "pulses": 1
+          }
+        }
+      ],
+      "transition_out": {
+        "type": "crossfade",
+        "seconds": 0.3
+      },
+      "acceptance": [
+        "Los chips quedan apagados al decir 'se borra'"
+      ],
+      "on_screen_text": [
+        "Al apagar, se borra"
+      ],
+      "sfx": [
+        "whoosh_soft"
+      ]
+    },
+    {
+      "id": "s6",
+      "objective": "Cerrar con la idea central y volver al inicio",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "ram",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            30
+          ]
+        },
+        {
+          "id": "ssd",
+          "generator": "ssd",
+          "position_mm": [
+            0,
+            0,
+            -34
+          ],
+          "rotation_deg": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "azimuth": 20,
+        "elevation": 10,
+        "moves": [
+          {
+            "type": "dolly_out",
+            "from": 0,
+            "to": 1,
+            "factor": 1.12
+          },
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": -30
+          }
+        ]
+      },
+      "animations": [],
+      "transition_out": {
+        "type": "cut"
+      },
+      "acceptance": [
+        "Ambas piezas se distinguen",
+        "El último plano enlaza con el primero para el bucle"
+      ],
+      "on_screen_text": [
+        "El disco recuerda. La RAM trabaja."
+      ],
+      "sfx": [
+        "impact"
+      ]
+    }
+  ]
+}

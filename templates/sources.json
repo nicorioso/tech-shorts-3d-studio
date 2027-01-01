@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "topic": "Tema",
+  "is_template": true,
+  "web_access": true,
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Afirmación exacta que usará el guion",
+      "kind": "confirmed_fact",
+      "confidence": "medium",
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Título de la página",
+          "url": "https://example.com/pagina",
+          "publisher": "Organización",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "manufacturer_docs"
+        }
+      ],
+      "context": "Condiciones en que es cierta",
+      "limitations": "Lo que la fuente no afirma"
+    }
+  ]
+}

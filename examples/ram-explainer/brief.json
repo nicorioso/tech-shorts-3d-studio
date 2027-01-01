@@ -1,0 +1,10 @@
+{
+  "topic": "¿Por qué tu computador necesita memoria RAM?",
+  "slug": "por-que-necesitas-ram",
+  "config": {
+    "style": "technical-explainer",
+    "video": {
+      "duration_seconds": 45
+    }
+  }
+}

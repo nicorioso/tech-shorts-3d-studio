@@ -1,0 +1,38 @@
+{
+  "id": "dynamic-explainer",
+  "name": "E · Dynamic Explainer",
+  "summary": "Explicador ágil para videos cortos: énfasis marcado, pausas mínimas y remates firmes.",
+  "engine": "qwen3",
+  "model": "qwen3-base",
+  "reference": {
+    "wav": "references/dynamic-explainer.wav",
+    "text": "¿Por qué tu computador necesita memoria ram si ya tiene un disco enorme? Porque guardar datos y trabajar con ellos son dos tareas distintas. La ram trabaja. El disco recuerda."
+  },
+  "origin": {
+    "note": "Voz inventada por el modelo a partir de esta descripción; no imita a ninguna persona.",
+    "steps": [
+      "qwen3-voicedesign, lote de 8, semilla 203, toma dynamic_4"
+    ],
+    "instruct": "Deep-voiced adult man, about 30, low baritone chest voice, firm and resonant, always staying in a low register. Neutral Latin American Spanish accent, as in Mexican or Colombian media, never Castilian: c and z sound like s. Character: sharp, quick-witted explainer for short videos; agile tight rhythm, crisp consonants, strong stress on key words, clear changes of intention, confident smile. Energy comes from rhythm and stress, not from volume or high pitch. Delivery: the first sentence is a genuine question whose pitch clearly rises at the very end, stressing 'memoria ram' and 'disco enorme'; the second is a flowing explanation stressing 'guardar', 'trabajar' and 'distintas'; the last two are short punchy statements with falling pitch and clear contrast between them. Very short pauses between sentences, no long silences."
+  },
+  "takes": 3,
+  "seed": 1,
+  "f0_range_hz": [
+    90,
+    140
+  ],
+  "speed": 0.96,
+  "range": 1.15,
+  "emphasis_pitch_st": 1.3,
+  "emphasis_db": 1.8,
+  "follow_intent": 0.8,
+  "pause_scale": 0.75,
+  "cadence": {
+    "question_st": 5,
+    "statement_st": -5,
+    "limit_st": 6
+  },
+  "preset": "punchy",
+  "f0_anchor_hz": 111,
+  "max_speech_wpm": 205
+}

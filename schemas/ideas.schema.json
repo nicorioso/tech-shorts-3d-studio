@@ -1,0 +1,281 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ideas",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "ideas"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "topic": {
+      "type": "string"
+    },
+    "ideas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "pillar",
+          "central_question",
+          "audience",
+          "promise",
+          "hook",
+          "twist",
+          "payoff",
+          "visual_concept",
+          "resources",
+          "complexity",
+          "shelf_life",
+          "misinformation_risk",
+          "scores"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pillar": {
+            "enum": [
+              "noticias",
+              "mitos",
+              "comparativas",
+              "curiosidades",
+              "historia",
+              "optimizacion",
+              "errores",
+              "funcionamiento",
+              "compra",
+              "explicacion_visual",
+              "experimentos",
+              "polemicas"
+            ]
+          },
+          "central_question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audience": {
+            "type": "string",
+            "minLength": 1
+          },
+          "promise": {
+            "type": "string",
+            "minLength": 1
+          },
+          "hook": {
+            "type": "string",
+            "minLength": 1
+          },
+          "twist": {
+            "type": "string",
+            "minLength": 1
+          },
+          "payoff": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visual_concept": {
+            "type": "string",
+            "minLength": 1
+          },
+          "resources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "complexity": {
+            "enum": [
+              "baja",
+              "media",
+              "alta"
+            ]
+          },
+          "shelf_life": {
+            "type": "string",
+            "minLength": 1
+          },
+          "misinformation_risk": {
+            "enum": [
+              "bajo",
+              "medio",
+              "alto"
+            ]
+          },
+          "scores": {
+            "type": "object",
+            "required": [
+              "hook",
+              "curiosity",
+              "practical_value",
+              "visual_3d",
+              "clarity",
+              "interaction",
+              "differentiation",
+              "feasibility"
+            ],
+            "properties": {
+              "hook": {
+                "type": "object",
+                "required": [
+                  "points",
+                  "reason"
+                ],
+                "properties": {
+                  "points": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
+              },
+              "curiosity": {
+                "type": "object",
+                "required": [
+                  "points",
+                  "reason"
+                ],
+                "properties": {
+                  "points": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
+              },
+              "practical_value": {
+                "type": "object",
+                "required": [
+                  "points",
+                  "reason"
+                ],
+                "properties": {
+                  "points": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
+              },
+              "visual_3d": {
+                "type": "object",
+                "required": [
+                  "points",
+                  "reason"
+                ],
+                "properties": {
+                  "points": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
+              },
+              "clarity": {
+                "type": "object",
+                "required": [
+                  "points",
+                  "reason"
+                ],
+                "properties": {
+                  "points": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
+              },
+              "interaction": {
+                "type": "object",
+                "required": [
+                  "points",
+                  "reason"
+                ],
+                "properties": {
+                  "points": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
+              },
+              "differentiation": {
+                "type": "object",
+                "required": [
+                  "points",
+                  "reason"
+                ],
+                "properties": {
+                  "points": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
+              },
+              "feasibility": {
+                "type": "object",
+                "required": [
+                  "points",
+                  "reason"
+                ],
+                "properties": {
+                  "points": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false
+}

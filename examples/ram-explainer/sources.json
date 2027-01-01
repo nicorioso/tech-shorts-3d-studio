@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "topic": "Para qué sirve la memoria RAM",
+  "web_access": true,
+  "notes": "Cifras de velocidad omitidas a propósito: varían mucho según el modelo y no hacen falta para la idea central.",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "La RAM es volátil: conserva los datos solo mientras recibe energía; un SSD es no volátil.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "What is the difference between memory and storage?",
+          "url": "https://www.kingston.com/en/blog/pc-performance/difference-between-memory-storage",
+          "publisher": "Kingston",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "manufacturer_docs"
+        },
+        {
+          "title": "How memory and storage work",
+          "url": "https://www.redhat.com/en/blog/memory-and-storage",
+          "publisher": "Red Hat",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "tech_media"
+        }
+      ],
+      "context": "Memoria principal DRAM y almacenamiento flash de consumo.",
+      "limitations": "No aplica a memorias persistentes especiales."
+    },
+    {
+      "id": "c02",
+      "claim": "Los SSD son significativamente más lentos que la RAM usada como memoria principal.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "How memory and storage work",
+          "url": "https://www.redhat.com/en/blog/memory-and-storage",
+          "publisher": "Red Hat",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "tech_media"
+        }
+      ],
+      "limitations": "Comparación cualitativa: no se da un factor."
+    },
+    {
+      "id": "c03",
+      "claim": "Windows puede escribir páginas de memoria modificadas en el archivo de paginación del disco y recuperarlas después.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Introduction to the page file",
+          "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+          "publisher": "Microsoft",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "manufacturer_docs"
+        },
+        {
+          "title": "Working Set — Win32 apps",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/memory/working-set",
+          "publisher": "Microsoft",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "manufacturer_docs"
+        }
+      ],
+      "context": "Otros sistemas usan mecanismos equivalentes (swap).",
+      "limitations": "Que se note lentitud depende del equipo; por eso el guion dice 'puede'."
+    }
+  ]
+}

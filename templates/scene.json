@@ -1,0 +1,65 @@
+{
+  "id": "s1",
+  "objective": "Qué se entiende al verla sin sonido",
+  "start_frame": 0,
+  "end_frame": 1,
+  "assets": [
+    {
+      "id": "gpu",
+      "generator": "gpu",
+      "params": {
+        "fans": 2,
+        "length": 240
+      },
+      "position_mm": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "camera": {
+    "azimuth": -24,
+    "elevation": 12,
+    "moves": [
+      {
+        "type": "orbit",
+        "from": 0,
+        "to": 1,
+        "degrees": 32
+      }
+    ]
+  },
+  "animations": [
+    {
+      "type": "fan_spin",
+      "target": "gpu",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "type": "explode",
+      "target": "gpu",
+      "from": 0.3,
+      "to": 0.8,
+      "params": {
+        "stagger": 0.1
+      }
+    }
+  ],
+  "transition_out": {
+    "type": "crossfade",
+    "seconds": 0.3
+  },
+  "on_screen_text": [
+    "Idea corta"
+  ],
+  "sfx": [
+    "whoosh"
+  ],
+  "conceptual": false,
+  "acceptance": [
+    "La tarjeta se ve completa",
+    "Las piezas separadas se distinguen"
+  ]
+}

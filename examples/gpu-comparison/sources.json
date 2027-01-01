@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "topic": "GPU de 8 GB y de 16 GB de VRAM",
+  "web_access": true,
+  "notes": "Sin benchmarks: no se consultó ninguna prueba independiente, así que el guion no da cuadros por segundo ni porcentajes.",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "AMD publica las dos versiones de la RX 9060 XT con 32 unidades de cómputo, interfaz de 128 bits y hasta 320 GB/s de ancho de banda.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "AMD Radeon RX 9060 XT (8GB)",
+          "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt-8gb.html",
+          "publisher": "AMD",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "specification"
+        },
+        {
+          "title": "AMD Radeon RX 9060 XT (16GB)",
+          "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt.html",
+          "publisher": "AMD",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "specification"
+        }
+      ],
+      "context": "Especificaciones de referencia del fabricante.",
+      "limitations": "El consumo típico difiere (150 W y 160 W); los modelos de ensambladores pueden variar."
+    },
+    {
+      "id": "c02",
+      "claim": "Una versión tiene 8 GB de memoria y la otra 16 GB.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "AMD Radeon RX 9060 XT (8GB)",
+          "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt-8gb.html",
+          "publisher": "AMD",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "specification"
+        },
+        {
+          "title": "AMD Radeon RX 9060 XT (16GB)",
+          "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt.html",
+          "publisher": "AMD",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "specification"
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "claim": "En una GPU dedicada, parte de los recursos puede quedar en la memoria del sistema cuando falta memoria de video.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Residency — Direct3D 12",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d12/residency",
+          "publisher": "Microsoft",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "manufacturer_docs"
+        }
+      ],
+      "context": "La aplicación puede hacerlo a propósito; el sistema lo hace solo como último recurso.",
+      "limitations": "Muchos juegos reducen antes la calidad de las texturas."
+    },
+    {
+      "id": "c04",
+      "claim": "Un recurso mal ubicado en la memoria del sistema puede afectar gravemente la tasa de cuadros.",
+      "kind": "confirmed_fact",
+      "confidence": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Residency — Direct3D 12",
+          "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d12/residency",
+          "publisher": "Microsoft",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "manufacturer_docs"
+        }
+      ],
+      "limitations": "Microsoft no cuantifica el efecto."
+    },
+    {
+      "id": "c05",
+      "claim": "Si la carga cabe en 8 GB, la memoria adicional no aporta velocidad por sí sola.",
+      "kind": "opinion",
+      "confidence": "medium",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "AMD Radeon RX 9060 XT (8GB)",
+          "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt-8gb.html",
+          "publisher": "AMD",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "specification"
+        },
+        {
+          "title": "AMD Radeon RX 9060 XT (16GB)",
+          "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt.html",
+          "publisher": "AMD",
+          "published": null,
+          "accessed": "2026-12-31",
+          "tier": "specification"
+        }
+      ],
+      "context": "Deducción propia a partir de c01: mismas unidades de cómputo y mismo ancho de banda.",
+      "limitations": "No es una medición."
+    }
+  ]
+}

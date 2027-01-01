@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "model": {
+    "profiles": {
+      "draft":     {"triangles_warn": 300000,  "materials_warn": 40, "textures_warn": 20, "texture_px_warn": 4096, "objects_warn": 800},
+      "preview":   {"triangles_warn": 800000,  "materials_warn": 50, "textures_warn": 30, "texture_px_warn": 4096, "objects_warn": 1500},
+      "final":     {"triangles_warn": 2500000, "materials_warn": 60, "textures_warn": 40, "texture_px_warn": 8192, "objects_warn": 3000},
+      "cinematic": {"triangles_warn": 6000000, "materials_warn": 80, "textures_warn": 60, "texture_px_warn": 8192, "objects_warn": 5000}
+    },
+    "degenerate_area_m2": 1e-12, "max_topology_faces": 3000000, "memory_warn_mb": 3000
+  },
+  "video": {
+    "duration_tolerance_frames": 1, "black_min_seconds": 0.35, "black_pixel_ratio": 0.98, "black_luma": 0.04,
+    "freeze_min_seconds": 2.0, "freeze_noise_db": -60, "flat_min_entropy": 3.0
+  },
+  "audio": {
+    "silence_db": -45, "silence_min_seconds": 1.6, "lufs_tolerance": 1.5,
+    "true_peak_margin_db": 0.3, "duration_tolerance_seconds": 0.12
+  },
+  "captions": {"max_cps": 21, "min_seconds": 0.5, "min_contrast": 4.5},
+  "script": {"hook_max_start_seconds": 2.0, "hook_max_words": 16, "max_sentence_words": 24, "max_static_seconds": 7.0}
+}

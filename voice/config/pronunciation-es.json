@@ -1,0 +1,29 @@
+{
+  "_ayuda": "Edita este archivo para corregir cómo se dice un término; no cambia los subtítulos. 'terms' admite varias palabras y respeta mayúsculas solo si el término es una sigla. 'units' = [singular, plural]. 'models' se aplica al número que sigue a una marca. 'engine_overrides' corrige un motor concreto.",
+  "terms": {
+    "RAM": "ram", "VRAM": "ve ram", "CPU": "ce pe u", "GPU": "ge pe u", "APU": "a pe u", "AMD": "a eme de", "NVIDIA": "envidia", "Nvidia": "envidia", "Intel": "íntel",
+    "Ryzen": "ráizen", "Radeon": "rádeon", "GeForce": "yifors", "RTX": "erre te equis", "RX": "erre equis", "GTX": "ge te equis", "Ti": "ti", "TI": "ti", "XT": "equis te", "XTX": "equis te equis",
+    "SSD": "ese ese de", "HDD": "hache de de", "NVMe": "ene ve eme e", "NVMe M.2": "ene ve eme e, eme punto dos", "M.2 NVMe": "eme punto dos, ene ve eme e", "M.2": "eme punto dos", "SATA": "sata", "PCI Express": "pe ce i exprés", "PCIe": "pe ce i exprés", "PC": "pe ce", "USB": "u ese be", "USB-C": "u ese be ce",
+    "DDR": "de de erre", "DDR4": "de de erre cuatro", "DDR5": "de de erre cinco", "DDR6": "de de erre seis", "GDDR6": "ge de de erre seis", "GDDR7": "ge de de erre siete", "JEDEC": "yédec", "HBM": "hache be eme",
+    "FPS": "efe pe ese", "DLSS": "de ele ese ese", "FSR": "efe ese erre", "XeSS": "equis e ese ese", "HDR": "hache de erre", "OLED": "óled", "IA": "i a", "BIOS": "bios", "UEFI": "u e efe i", "TDP": "te de pe",
+    "ray tracing": "réi tréisin", "benchmark": "bénchmark", "benchmarks": "bénchmarks", "overclocking": "overclókin", "undervolting": "andervóltin", "hardware": "járdwer", "software": "sófwer", "gaming": "guéimin", "frame": "fréim", "frames": "fréims", "streaming": "estrímin", "cooler": "cúler", "setup": "sétap",
+    "Windows": "uíndous", "Linux": "línux", "Minecraft": "máincraft", "Steam": "estím", "i3": "i tres", "i5": "i cinco", "i7": "i siete", "i9": "i nueve", "Core": "cor", "Core Ultra": "cor últra"
+  },
+  "units": {
+    "GB": ["giga", "gigas"], "TB": ["tera", "teras"], "MB": ["mega", "megas"], "KB": ["kilobyte", "kilobytes"],
+    "GB/s": ["giga por segundo", "gigas por segundo"], "MB/s": ["mega por segundo", "megas por segundo"], "TB/s": ["tera por segundo", "teras por segundo"], "Gbps": ["gigabit por segundo", "gigabits por segundo"], "Mbps": ["megabit por segundo", "megabits por segundo"],
+    "GHz": ["gigahercio", "gigahercios"], "MHz": ["megahercio", "megahercios"], "Hz": ["hercio", "hercios"], "MT/s": ["megatransferencia por segundo", "megatransferencias por segundo"], "Gbit": ["gigabit", "gigabits"],
+    "FPS": ["efe pe ese", "efe pe ese"], "ms": ["milisegundo", "milisegundos"], "ns": ["nanosegundo", "nanosegundos"], "nm": ["nanómetro", "nanómetros"], "mm": ["milímetro", "milímetros"], "cm": ["centímetro", "centímetros"],
+    "W": ["vatio", "vatios"], "V": ["voltio", "voltios"], "°C": ["grado", "grados"], "%": ["por ciento", "por ciento"], "K": ["ka", "ka"], "USD": ["dólar", "dólares"]
+  },
+  "models": {
+    "brands": ["RTX", "GTX", "RX", "Ryzen 3", "Ryzen 5", "Ryzen 7", "Ryzen 9", "Ryzen Threadripper", "Core i3", "Core i5", "Core i7", "Core i9", "Arc"],
+    "suffixes": {"X": "equis", "X3D": "equis tres de", "G": "ge", "GE": "ge e", "F": "efe", "K": "ka", "KF": "ka efe", "KS": "ka ese", "XT": "equis te", "XTX": "equis te equis", "GRE": "ge erre e", "S": "ese", "U": "u", "H": "hache", "HX": "hache equis"},
+    "_ayuda": "4070 → cuarenta setenta; 6600 y 5700 → seis mil seiscientos, cinco mil setecientos"
+  },
+  "resolutions": {"720p": "setecientos veinte pe", "1080p": "mil ochenta pe", "1440p": "mil cuatrocientos cuarenta pe", "2160p": "dos mil ciento sesenta pe", "4K": "cuatro ka", "8K": "ocho ka", "2K": "dos ka"},
+  "symbols": {"×": "por", "=": "igual a", "+": "más", "&": "y", "vs": "contra", "vs.": "contra"},
+  "engine_overrides": {
+    "qwen3": {"SSD": "ese-ese-dé", "HDD": "hache-de-dé", "DLSS": "de-ele-ese-ese", "DDR": "dé-dé-erre", "DDR4": "dé-dé-erre cuatro", "DDR5": "dé-dé-erre cinco", "DDR6": "dé-dé-erre seis", "GDDR6": "ge-dé-dé-erre seis", "GDDR7": "ge-dé-dé-erre siete"}
+  }
+}

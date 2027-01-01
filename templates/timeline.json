@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "project": "plantilla",
+  "fps": 30,
+  "total_frames": 468,
+  "duration": 15.6,
+  "timing_status": "estimated",
+  "wpm": 155,
+  "convention": "fotogramas enteros, base 0, intervalos [inicio, fin); Blender = linea - inicio_escena + 1",
+  "beats": [
+    {
+      "id": "b01",
+      "scene": "s1",
+      "section": "hook",
+      "narration": "¿Pregunta que abre una duda?",
+      "visual": "Qué se ve",
+      "camera": "Órbita lenta",
+      "animation": "assemble",
+      "on_screen_text": "Idea corta",
+      "emphasis": [
+        "duda"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        }
+      ],
+      "music": "ambient",
+      "start_frame": 0,
+      "end_frame": 63,
+      "start": 0.0,
+      "end": 2.1,
+      "duration": 2.1
+    },
+    {
+      "id": "b02",
+      "scene": "s1",
+      "section": "problem",
+      "narration": "Por qué le importa a quien lo ve.",
+      "visual": "Qué cambia en pantalla",
+      "music": "ambient",
+      "start_frame": 63,
+      "end_frame": 162,
+      "start": 2.1,
+      "end": 5.4,
+      "duration": 3.3
+    },
+    {
+      "id": "b03",
+      "scene": "s2",
+      "section": "development",
+      "narration": "Primer paso de la explicación.",
+      "visual": "Detalle del componente",
+      "claims": [
+        "c01"
+      ],
+      "music": "ambient",
+      "start_frame": 162,
+      "end_frame": 225,
+      "start": 5.4,
+      "end": 7.5,
+      "duration": 2.1
+    },
+    {
+      "id": "b04",
+      "scene": "s2",
+      "section": "reveal",
+      "narration": "La idea que lo cambia todo.",
+      "visual": "Se ilumina la pieza clave",
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "start_frame": 225,
+      "end_frame": 300,
+      "start": 7.5,
+      "end": 10.0,
+      "duration": 2.5
+    },
+    {
+      "id": "b05",
+      "scene": "s3",
+      "section": "payoff",
+      "narration": "Qué puedes hacer con esto.",
+      "visual": "Plano general",
+      "music": "ambient",
+      "start_frame": 300,
+      "end_frame": 364,
+      "start": 10.0,
+      "end": 12.133333,
+      "duration": 2.133333
+    },
+    {
+      "id": "b06",
+      "scene": "s3",
+      "section": "close",
+      "narration": "Frase final que enlaza con el inicio.",
+      "visual": "Vuelve la composición inicial",
+      "music": "ambient",
+      "start_frame": 364,
+      "end_frame": 468,
+      "start": 12.133333,
+      "end": 15.6,
+      "duration": 3.466667
+    }
+  ]
+}

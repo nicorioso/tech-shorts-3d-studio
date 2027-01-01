@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "timeline",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "fps",
+    "total_frames",
+    "timing_status",
+    "beats"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "project": {
+      "type": "string"
+    },
+    "fps": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "total_frames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "duration": {
+      "type": "number",
+      "minimum": 0
+    },
+    "timing_status": {
+      "enum": [
+        "estimated",
+        "aligned_estimate",
+        "measured"
+      ]
+    },
+    "wpm": {
+      "type": "number"
+    },
+    "convention": {
+      "type": "string"
+    },
+    "beats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "scene",
+          "start_frame",
+          "end_frame",
+          "narration"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+          },
+          "scene": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$"
+          },
+          "section": {
+            "enum": [
+              "hook",
+              "problem",
+              "development",
+              "reveal",
+              "payoff",
+              "close",
+              "cta"
+            ]
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "start": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end": {
+            "type": "number",
+            "minimum": 0
+          },
+          "duration": {
+            "type": "number",
+            "minimum": 0
+          },
+          "narration": {
+            "type": "string"
+          },
+          "visual": {
+            "type": "string"
+          },
+          "camera": {
+            "type": "string"
+          },
+          "animation": {
+            "type": "string"
+          },
+          "on_screen_text": {
+            "type": "string"
+          },
+          "emphasis": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "sfx": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "at": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "gain_db": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "music": {
+            "type": "string"
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "direction": {
+            "type": "string"
+          },
+          "edit_notes": {
+            "type": "string"
+          },
+          "pause_after": {
+            "type": "number",
+            "minimum": 0
+          },
+          "silent": {
+            "type": "boolean"
+          },
+          "voice_file": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "voice_seconds": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "words": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "text",
+                "start",
+                "end"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "end": {
+                  "type": "number",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false
+}

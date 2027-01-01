@@ -1,0 +1,12 @@
+{
+  "_ayuda": "Valores compartidos. La voz elegida en cada equipo se guarda en voice-defaults.local.json con: py voice/scripts/synthesize_voice.py --select neo-loquendo. Con active_profile en null se usa la voz del sistema.",
+  "active_profile": null,
+  "history": [],
+  "target_wpm": [
+    155,
+    175
+  ],
+  "takes": 3,
+  "passage_words": 48,
+  "timeout_seconds": 1800
+}

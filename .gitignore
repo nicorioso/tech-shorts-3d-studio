@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Producciones y biblioteca: viven en la carpeta de trabajo, nunca en la skill
+/output/
+/library/
+/audios/
+
+# Ajustes de cada equipo
+voice/config/voice-defaults.local.json
+.env
+.env.*
+
+# Temporales y sistema
+*.tmp
+*.log
+*.blend1
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

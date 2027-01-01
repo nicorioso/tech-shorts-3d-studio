@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "title": "Título provisional",
+  "hooks": [
+    {
+      "type": "curiosity",
+      "text": "¿Pregunta que abre una duda?",
+      "reason": "Por qué funcionaría"
+    },
+    {
+      "type": "verifiable_fact",
+      "text": "Dato concreto y comprobable.",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "type": "debate",
+      "text": "Postura discutible con argumentos."
+    }
+  ],
+  "selected_hook": "¿Pregunta que abre una duda?",
+  "beats": [
+    {
+      "id": "b01",
+      "scene": "s1",
+      "section": "hook",
+      "narration": "¿Pregunta que abre una duda?",
+      "visual": "Qué se ve",
+      "camera": "Órbita lenta",
+      "animation": "assemble",
+      "on_screen_text": "Idea corta",
+      "emphasis": [
+        "duda"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        }
+      ],
+      "music": "ambient"
+    },
+    {
+      "id": "b02",
+      "scene": "s1",
+      "section": "problem",
+      "narration": "Por qué le importa a quien lo ve.",
+      "visual": "Qué cambia en pantalla",
+      "music": "ambient"
+    },
+    {
+      "id": "b03",
+      "scene": "s2",
+      "section": "development",
+      "narration": "Primer paso de la explicación.",
+      "visual": "Detalle del componente",
+      "claims": [
+        "c01"
+      ],
+      "music": "ambient"
+    },
+    {
+      "id": "b04",
+      "scene": "s2",
+      "section": "reveal",
+      "narration": "La idea que lo cambia todo.",
+      "visual": "Se ilumina la pieza clave",
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient"
+    },
+    {
+      "id": "b05",
+      "scene": "s3",
+      "section": "payoff",
+      "narration": "Qué puedes hacer con esto.",
+      "visual": "Plano general",
+      "music": "ambient"
+    },
+    {
+      "id": "b06",
+      "scene": "s3",
+      "section": "close",
+      "narration": "Frase final que enlaza con el inicio.",
+      "visual": "Vuelve la composición inicial",
+      "music": "ambient"
+    }
+  ]
+}

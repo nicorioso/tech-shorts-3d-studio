@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "note": "Márgenes de trabajo en píxeles sobre 1080x1920. Son parámetros propios, no cifras oficiales ni universales: las interfaces cambian por versión, dispositivo e idioma. Revísalos con una captura real de cada app.",
+  "zones": {
+    "tiktok":   {"top": 160, "bottom": 400, "left": 60, "right": 140},
+    "shorts":   {"top": 140, "bottom": 400, "left": 60, "right": 150},
+    "reels":    {"top": 220, "bottom": 420, "left": 60, "right": 130},
+    "combined": {"top": 220, "bottom": 420, "left": 60, "right": 150},
+    "none":     {"top": 60,  "bottom": 60,  "left": 60, "right": 60}
+  }
+}

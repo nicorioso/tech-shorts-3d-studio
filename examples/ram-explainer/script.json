@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "title": "¿Por qué tu computador necesita memoria RAM?",
+  "hooks": [
+    {
+      "type": "curiosity",
+      "text": "¿Para qué quiere RAM tu computador, si ya tiene un disco enorme?",
+      "reason": "Plantea una contradicción que el espectador ya tuvo."
+    },
+    {
+      "type": "verifiable_fact",
+      "text": "Cada vez que apagas el computador, su memoria RAM se borra.",
+      "claims": [
+        "c01"
+      ],
+      "reason": "Dato comprobable y poco conocido fuera del nicho."
+    },
+    {
+      "type": "debate",
+      "text": "Más disco no es más velocidad. Lo que te falta puede ser RAM.",
+      "reason": "Invita a discutir, pero exige matices."
+    }
+  ],
+  "selected_hook": "¿Para qué quiere RAM tu computador, si ya tiene un disco enorme?",
+  "beats": [
+    {
+      "id": "b01",
+      "scene": "s1",
+      "section": "hook",
+      "narration": "¿Para qué quiere RAM tu computador, si ya tiene un disco enorme?",
+      "visual": "Un módulo de RAM despiezado se arma frente a la cámara",
+      "camera": "Órbita corta",
+      "animation": "assemble",
+      "on_screen_text": "¿Para qué sirve / la RAM?",
+      "emphasis": [
+        "RAM"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        },
+        {
+          "name": "impact",
+          "at": 2.2
+        }
+      ],
+      "music": "ambient",
+      "claims": [],
+      "direction": "Pregunta directa, sin saludo."
+    },
+    {
+      "id": "b02",
+      "scene": "s2",
+      "section": "problem",
+      "narration": "Porque guardar datos y trabajar con ellos son dos tareas distintas.",
+      "visual": "Una unidad SSD",
+      "camera": "Acercamiento",
+      "animation": "highlight",
+      "on_screen_text": "Guardar ≠ trabajar",
+      "emphasis": [
+        "guardar",
+        "trabajar"
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": []
+    },
+    {
+      "id": "b03",
+      "scene": "s2",
+      "section": "development",
+      "narration": "Tu SSD conserva programas y archivos incluso con el equipo apagado. Pero es bastante más lento que la RAM.",
+      "visual": "La luz recorre los chips del SSD",
+      "camera": "Acercamiento",
+      "animation": "highlight",
+      "on_screen_text": "SSD: guarda",
+      "emphasis": [
+        "SSD",
+        "lento"
+      ],
+      "sfx": [
+        {
+          "name": "tick",
+          "at": 0.2
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "scene": "s3",
+      "section": "development",
+      "narration": "Por eso, cuando abres un programa, lo que necesita se copia del SSD a la RAM.",
+      "visual": "Paquetes de luz suben del SSD a la RAM",
+      "camera": "Leve órbita",
+      "animation": "data_flow",
+      "on_screen_text": "Del SSD a la RAM",
+      "emphasis": [
+        "copia"
+      ],
+      "sfx": [
+        {
+          "name": "data",
+          "at": 0.6
+        }
+      ],
+      "music": "ambient",
+      "claims": [],
+      "edit_notes": "Visualización conceptual: no representa velocidades reales."
+    },
+    {
+      "id": "b05",
+      "scene": "s3",
+      "section": "reveal",
+      "narration": "Ahí el procesador lo tiene a mano, como herramientas sobre una mesa de trabajo.",
+      "visual": "Los paquetes van y vuelven entre la RAM y el procesador",
+      "camera": "Leve órbita",
+      "animation": "data_flow bidireccional",
+      "on_screen_text": "RAM: tu mesa de trabajo",
+      "emphasis": [
+        "mesa"
+      ],
+      "sfx": [
+        {
+          "name": "data",
+          "at": 0.3
+        }
+      ],
+      "music": "ambient",
+      "claims": []
+    },
+    {
+      "id": "b06",
+      "scene": "s4",
+      "section": "development",
+      "narration": "¿Y si la mesa se llena? El sistema mueve parte al disco, y todo puede sentirse más lento.",
+      "visual": "Los chips se encienden en rojo y parte de la luz baja al SSD",
+      "camera": "Acercamiento",
+      "animation": "highlight + data_flow",
+      "on_screen_text": "Mesa llena",
+      "emphasis": [
+        "llena",
+        "lento"
+      ],
+      "sfx": [
+        {
+          "name": "riser",
+          "at": 0.2
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b07",
+      "scene": "s5",
+      "section": "payoff",
+      "narration": "Eso sí: al apagar el equipo, la RAM se borra. Por eso importa guardar tu trabajo.",
+      "visual": "La luz de los chips se apaga",
+      "camera": "Detalle sobre los chips",
+      "animation": "highlight que se extingue",
+      "on_screen_text": "Al apagar, se borra",
+      "emphasis": [
+        "borra"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_soft",
+          "at": 1.0
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b08",
+      "scene": "s6",
+      "section": "close",
+      "narration": "El disco recuerda. La RAM trabaja.",
+      "visual": "RAM y SSD juntos",
+      "camera": "Alejamiento",
+      "animation": "",
+      "on_screen_text": "El disco recuerda. / La RAM trabaja.",
+      "emphasis": [
+        "recuerda",
+        "trabaja"
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": []
+    },
+    {
+      "id": "b09",
+      "scene": "s6",
+      "section": "cta",
+      "narration": "¿Cuánta RAM tiene tu equipo?",
+      "visual": "Se mantiene el plano final",
+      "camera": "Alejamiento",
+      "animation": "",
+      "on_screen_text": "",
+      "emphasis": [
+        "RAM"
+      ],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": []
+    }
+  ],
+  "editorial_notes": [
+    "La analogía de la mesa simplifica la jerarquía de memoria: omite las cachés del procesador."
+  ]
+}

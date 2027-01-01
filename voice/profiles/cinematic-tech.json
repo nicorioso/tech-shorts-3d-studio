@@ -1,0 +1,37 @@
+{
+  "id": "cinematic-tech",
+  "name": "D · Cinematic Tech",
+  "summary": "Documental tecnológico: voz grave, cercana y con peso, sin épica.",
+  "engine": "qwen3",
+  "model": "qwen3-base",
+  "reference": {
+    "wav": "references/cinematic-tech.wav",
+    "text": "¿Por qué tu computador necesita memoria ram si ya tiene un disco enorme? Porque guardar datos y trabajar con ellos son dos tareas distintas. La ram trabaja. El disco recuerda."
+  },
+  "origin": {
+    "note": "Voz inventada por el modelo a partir de esta descripción; no imita a ninguna persona.",
+    "steps": [
+      "qwen3-voicedesign, lote de 8, semilla 21, toma cinematic_1"
+    ],
+    "instruct": "Adult man, about 35, deep resonant low baritone, smooth, close to the microphone, strong presence. Modern technology documentary narrator: calm authority, intimate intensity, controlled emphasis, never epic or theatrical. Intriguing question, measured explanation, and two weighty, definitive closing lines with falling pitch. Neutral Latin American Spanish accent, as in Mexican or Colombian media, never Castilian: c and z sound like s. Very short pauses between sentences."
+  },
+  "takes": 3,
+  "seed": 1,
+  "f0_range_hz": [
+    75,
+    120
+  ],
+  "speed": 0.98,
+  "pitch_st": -0.8,
+  "emphasis_db": 1.0,
+  "follow_intent": 0.4,
+  "pause_scale": 1.2,
+  "cadence": {
+    "question_st": 3,
+    "statement_st": -4,
+    "limit_st": 5
+  },
+  "preset": "presence",
+  "f0_anchor_hz": 107,
+  "max_speech_wpm": 180
+}

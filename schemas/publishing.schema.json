@@ -1,0 +1,331 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "publishing",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "platforms",
+    "credits",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "platforms": {
+      "type": "object",
+      "required": [
+        "tiktok",
+        "shorts",
+        "reels"
+      ],
+      "properties": {
+        "tiktok": {
+          "type": "object",
+          "required": [
+            "titles",
+            "recommended_title",
+            "short_description",
+            "long_description",
+            "hashtags",
+            "keywords",
+            "pinned_comment",
+            "covers"
+          ],
+          "properties": {
+            "titles": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 5,
+              "maxItems": 5,
+              "uniqueItems": true
+            },
+            "recommended_title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "short_description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "long_description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "hashtags": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^#[^\\s#]+$"
+              },
+              "minItems": 5,
+              "maxItems": 8,
+              "uniqueItems": true
+            },
+            "keywords": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 3
+            },
+            "pinned_comment": {
+              "type": "string",
+              "minLength": 1
+            },
+            "cta": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "alt_text": {
+              "type": "string"
+            },
+            "covers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "text",
+                  "concept",
+                  "time"
+                ],
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "concept": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "time": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                },
+                "additionalProperties": false
+              },
+              "minItems": 3,
+              "maxItems": 3
+            }
+          },
+          "additionalProperties": false
+        },
+        "shorts": {
+          "type": "object",
+          "required": [
+            "titles",
+            "recommended_title",
+            "short_description",
+            "long_description",
+            "hashtags",
+            "keywords",
+            "pinned_comment",
+            "covers"
+          ],
+          "properties": {
+            "titles": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 5,
+              "maxItems": 5,
+              "uniqueItems": true
+            },
+            "recommended_title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "short_description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "long_description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "hashtags": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^#[^\\s#]+$"
+              },
+              "minItems": 5,
+              "maxItems": 8,
+              "uniqueItems": true
+            },
+            "keywords": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 3
+            },
+            "pinned_comment": {
+              "type": "string",
+              "minLength": 1
+            },
+            "cta": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "alt_text": {
+              "type": "string"
+            },
+            "covers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "text",
+                  "concept",
+                  "time"
+                ],
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "concept": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "time": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                },
+                "additionalProperties": false
+              },
+              "minItems": 3,
+              "maxItems": 3
+            }
+          },
+          "additionalProperties": false
+        },
+        "reels": {
+          "type": "object",
+          "required": [
+            "titles",
+            "recommended_title",
+            "short_description",
+            "long_description",
+            "hashtags",
+            "keywords",
+            "pinned_comment",
+            "covers"
+          ],
+          "properties": {
+            "titles": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 5,
+              "maxItems": 5,
+              "uniqueItems": true
+            },
+            "recommended_title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "short_description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "long_description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "hashtags": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^#[^\\s#]+$"
+              },
+              "minItems": 5,
+              "maxItems": 8,
+              "uniqueItems": true
+            },
+            "keywords": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 3
+            },
+            "pinned_comment": {
+              "type": "string",
+              "minLength": 1
+            },
+            "cta": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "alt_text": {
+              "type": "string"
+            },
+            "covers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "text",
+                  "concept",
+                  "time"
+                ],
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "concept": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "time": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                },
+                "additionalProperties": false
+              },
+              "minItems": 3,
+              "maxItems": 3
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "credits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

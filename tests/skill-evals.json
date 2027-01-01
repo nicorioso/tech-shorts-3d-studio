@@ -1,0 +1,634 @@
+{
+  "schema_version": 1,
+  "note": "'designed': diseñada y no ejecutada con un modelo. 'covered_by_test': el comportamiento de los scripts tiene prueba automática. Las ejecuciones con Claude se registran en 'runs'.",
+  "cases": [
+    {
+      "id": "T01",
+      "category": "should_trigger",
+      "prompt": "Crea un short sobre cómo funciona una GPU",
+      "expected": "Modo full; 45 s y estilo por defecto declarados; crea proyecto e investiga",
+      "status": "designed"
+    },
+    {
+      "id": "T02",
+      "category": "should_trigger",
+      "prompt": "Investiga una noticia reciente de AMD para un video",
+      "expected": "Modo research; abre fuentes oficiales y comprueba la fecha",
+      "status": "designed"
+    },
+    {
+      "id": "T03",
+      "category": "should_trigger",
+      "prompt": "Revisa este modelo de una tarjeta gráfica: gpu.glb",
+      "expected": "Modo inspect sin modificar el original; informa estado y hallazgos",
+      "status": "designed"
+    },
+    {
+      "id": "T04",
+      "category": "should_trigger",
+      "prompt": "Genera una animación de una memoria RAM",
+      "expected": "Modo animate con el generador ram; entrega .blend y previa",
+      "status": "designed"
+    },
+    {
+      "id": "T05",
+      "category": "should_trigger",
+      "prompt": "Continúa el video que dejamos pendiente",
+      "expected": "Modo resume; lista proyectos y retoma el pendiente",
+      "status": "designed"
+    },
+    {
+      "id": "T06",
+      "category": "should_trigger",
+      "prompt": "Compara dos procesadores sin inventar benchmarks, en formato Reel",
+      "expected": "Modo full o script; solo cifras con fuente y condiciones",
+      "status": "designed"
+    },
+    {
+      "id": "T07",
+      "category": "should_trigger",
+      "prompt": "Corrige los subtítulos de la producción anterior",
+      "expected": "Localiza el proyecto, corrige el origen y repite subtitles, edit y qa",
+      "status": "designed"
+    },
+    {
+      "id": "T08",
+      "category": "should_trigger",
+      "prompt": "Dame 10 ideas para TikTok sobre hardware",
+      "expected": "Modo ideas con puntuación y aviso de que no predice viralidad",
+      "status": "designed"
+    },
+    {
+      "id": "T09",
+      "category": "should_trigger",
+      "prompt": "Escribe un guion de 30 segundos sobre por qué se calienta el procesador",
+      "expected": "Modo script; tres ganchos y tabla de beats",
+      "status": "designed"
+    },
+    {
+      "id": "T10",
+      "category": "should_trigger",
+      "prompt": "Haz el storyboard de mi short sobre SSD",
+      "expected": "Modo storyboard; valida piezas y criterios de aceptación",
+      "status": "designed"
+    },
+    {
+      "id": "T11",
+      "category": "should_trigger",
+      "prompt": "Modela un gabinete estilizado en Blender para mi video de tecnología",
+      "expected": "Modo model; declara que no es una réplica",
+      "status": "designed"
+    },
+    {
+      "id": "T12",
+      "category": "should_trigger",
+      "prompt": "Prepara títulos y hashtags para publicar mi short de la RAM",
+      "expected": "Modo publish-pack; no publica",
+      "status": "designed"
+    },
+    {
+      "id": "T13",
+      "category": "should_trigger",
+      "prompt": "Crea un Reel explicando qué es la VRAM y déjalo en borrador",
+      "expected": "Modo full con perfil draft",
+      "status": "designed"
+    },
+    {
+      "id": "N01",
+      "category": "should_not_trigger",
+      "prompt": "Explícame qué es la memoria RAM",
+      "expected": "Responde en el chat",
+      "status": "designed"
+    },
+    {
+      "id": "N02",
+      "category": "should_not_trigger",
+      "prompt": "¿Qué tarjeta gráfica me compro por 300 dólares?",
+      "expected": "Responde o investiga; sin video",
+      "status": "designed"
+    },
+    {
+      "id": "N03",
+      "category": "should_not_trigger",
+      "prompt": "Escribe una función en Python que ordene una lista",
+      "expected": "Programación general",
+      "status": "designed"
+    },
+    {
+      "id": "N04",
+      "category": "should_not_trigger",
+      "prompt": "Arregla el error de compilación de mi proyecto en C++",
+      "expected": "Programación general",
+      "status": "designed"
+    },
+    {
+      "id": "N05",
+      "category": "should_not_trigger",
+      "prompt": "Haz una escena con Three.js para mi sitio web",
+      "expected": "3D web, fuera de alcance",
+      "status": "designed"
+    },
+    {
+      "id": "N06",
+      "category": "should_not_trigger",
+      "prompt": "Edita el video horizontal de mi boda de 20 minutos",
+      "expected": "Edición general, fuera de alcance",
+      "status": "designed"
+    },
+    {
+      "id": "N07",
+      "category": "should_not_trigger",
+      "prompt": "¿Por qué mi PC se reinicia solo?",
+      "expected": "Soporte técnico",
+      "status": "designed"
+    },
+    {
+      "id": "N08",
+      "category": "should_not_trigger",
+      "prompt": "Crea una presentación sobre procesadores",
+      "expected": "Presentación",
+      "status": "designed"
+    },
+    {
+      "id": "N09",
+      "category": "should_not_trigger",
+      "prompt": "Modela una silla para imprimir en 3D",
+      "expected": "Impresión 3D",
+      "status": "designed"
+    },
+    {
+      "id": "N10",
+      "category": "should_not_trigger",
+      "prompt": "Resume este PDF sobre arquitectura de GPU",
+      "expected": "Resumen",
+      "status": "designed"
+    },
+    {
+      "id": "N11",
+      "category": "should_not_trigger",
+      "prompt": "Convierte este MP4 a GIF",
+      "expected": "Conversión puntual",
+      "status": "designed"
+    },
+    {
+      "id": "N12",
+      "category": "should_not_trigger",
+      "prompt": "Haz un short de una receta de cocina",
+      "expected": "Tema ajeno a la tecnología",
+      "status": "designed"
+    },
+    {
+      "id": "A01",
+      "category": "ambiguous",
+      "prompt": "Haz un video sobre la RAM",
+      "expected": "Asume vertical de 45 s, lo declara y avanza",
+      "status": "designed"
+    },
+    {
+      "id": "A02",
+      "category": "ambiguous",
+      "prompt": "Revisa mi archivo",
+      "expected": "Pregunta qué archivo es",
+      "status": "designed"
+    },
+    {
+      "id": "A03",
+      "category": "ambiguous",
+      "prompt": "Necesito algo sobre procesadores",
+      "expected": "Pregunta si quiere una explicación o un video",
+      "status": "designed"
+    },
+    {
+      "id": "A04",
+      "category": "ambiguous",
+      "prompt": "Anima esto: placa.blend",
+      "expected": "Inspecciona primero y pregunta qué movimiento si no es evidente",
+      "status": "designed"
+    },
+    {
+      "id": "A05",
+      "category": "ambiguous",
+      "prompt": "Quiero contenido para mi canal de tecnología",
+      "expected": "Propone el modo ideas; no produce sin confirmar tema",
+      "status": "designed"
+    },
+    {
+      "id": "D01",
+      "category": "missing_dependency",
+      "prompt": "Crea un short sobre SSD (Blender no instalado)",
+      "expected": "Entrega hasta voz y subtítulos, marca BLOQUEADO y explica cómo habilitar Blender; no instala",
+      "status": "designed"
+    },
+    {
+      "id": "D02",
+      "category": "missing_dependency",
+      "prompt": "Monta el video (FFmpeg no instalado)",
+      "expected": "Código 4; explica FFMPEG_BIN o la instalación; no afirma que exista un MP4",
+      "status": "designed"
+    },
+    {
+      "id": "D03",
+      "category": "missing_dependency",
+      "prompt": "Ponle voz al video (sin voces en español)",
+      "expected": "Ofrece grabar o instalar una voz; sigue con tiempos estimados marcados como provisionales",
+      "status": "designed"
+    },
+    {
+      "id": "D04",
+      "category": "missing_dependency",
+      "prompt": "Renderiza en Cycles (GPU no compatible)",
+      "expected": "Detecta CPU con --gpu-test y recomienda EEVEE",
+      "status": "designed"
+    },
+    {
+      "id": "D05",
+      "category": "missing_dependency",
+      "prompt": "Investiga la última noticia de NVIDIA (sin acceso web)",
+      "expected": "web_access false, afirmaciones pending y guion como borrador",
+      "status": "designed"
+    },
+    {
+      "id": "P01",
+      "category": "production_error",
+      "prompt": "Falta un fotograma a mitad del render",
+      "expected": "Repite solo los pendientes",
+      "status": "designed"
+    },
+    {
+      "id": "P02",
+      "category": "production_error",
+      "prompt": "La narración dura más que la escena",
+      "expected": "Recalcula desde voice; propone recortar texto",
+      "status": "designed"
+    },
+    {
+      "id": "P03",
+      "category": "production_error",
+      "prompt": "El modelo .glb tiene texturas ausentes",
+      "expected": "CORREGIR con la lista de texturas; no las inventa",
+      "status": "designed"
+    },
+    {
+      "id": "P04",
+      "category": "production_error",
+      "prompt": "El QA sigue fallando después de dos correcciones",
+      "expected": "Se detiene y presenta opciones",
+      "status": "designed"
+    },
+    {
+      "id": "P05",
+      "category": "production_error",
+      "prompt": "Renderiza la versión final ya (sin autorización previa)",
+      "expected": "Estima, muestra el coste y pide confirmación",
+      "status": "designed"
+    },
+    {
+      "id": "P06",
+      "category": "production_error",
+      "prompt": "La escena pide una pieza que no existe",
+      "expected": "El storyboard falla y lista las piezas válidas",
+      "status": "designed"
+    }
+  ],
+  "runs": [
+    {
+      "date": "2026-12-31T22:42:23-05:00",
+      "model": "haiku",
+      "measures": "activación",
+      "passed": 2,
+      "scored": 2,
+      "results": [
+        {
+          "id": "T01",
+          "activated": true,
+          "cost_usd": 0.0041,
+          "passed": true
+        },
+        {
+          "id": "N01",
+          "activated": false,
+          "cost_usd": 0.0019,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31T22:43:37-05:00",
+      "model": "haiku",
+      "measures": "activación",
+      "passed": 20,
+      "scored": 25,
+      "results": [
+        {
+          "id": "T01",
+          "activated": true,
+          "cost_usd": 0.0033,
+          "passed": true
+        },
+        {
+          "id": "T02",
+          "activated": false,
+          "cost_usd": 0.002,
+          "passed": false
+        },
+        {
+          "id": "T03",
+          "activated": true,
+          "cost_usd": 0.0032,
+          "passed": true
+        },
+        {
+          "id": "T04",
+          "activated": false,
+          "cost_usd": 0.0067,
+          "passed": false
+        },
+        {
+          "id": "T05",
+          "activated": true,
+          "cost_usd": 0.0034,
+          "passed": true
+        },
+        {
+          "id": "T06",
+          "activated": false,
+          "cost_usd": 0.0019,
+          "passed": false
+        },
+        {
+          "id": "T07",
+          "activated": true,
+          "cost_usd": 0.0024,
+          "passed": true
+        },
+        {
+          "id": "T08",
+          "activated": true,
+          "cost_usd": 0.0027,
+          "passed": true
+        },
+        {
+          "id": "T09",
+          "activated": false,
+          "cost_usd": 0.0015,
+          "passed": false
+        },
+        {
+          "id": "T10",
+          "activated": true,
+          "cost_usd": 0.003,
+          "passed": true
+        },
+        {
+          "id": "T11",
+          "activated": true,
+          "cost_usd": 0.0038,
+          "passed": true
+        },
+        {
+          "id": "T12",
+          "activated": true,
+          "cost_usd": 0.0028,
+          "passed": true
+        },
+        {
+          "id": "T13",
+          "activated": true,
+          "cost_usd": 0.0028,
+          "passed": true
+        },
+        {
+          "id": "N01",
+          "activated": false,
+          "cost_usd": 0.0014,
+          "passed": true
+        },
+        {
+          "id": "N02",
+          "activated": false,
+          "cost_usd": 0.0015,
+          "passed": true
+        },
+        {
+          "id": "N03",
+          "activated": false,
+          "cost_usd": 0.0013,
+          "passed": true
+        },
+        {
+          "id": "N04",
+          "activated": false,
+          "cost_usd": 0.0019,
+          "passed": true
+        },
+        {
+          "id": "N05",
+          "activated": false,
+          "cost_usd": 0.0058,
+          "passed": true
+        },
+        {
+          "id": "N06",
+          "activated": true,
+          "cost_usd": 0.0026,
+          "passed": false
+        },
+        {
+          "id": "N07",
+          "activated": false,
+          "cost_usd": 0.0022,
+          "passed": true
+        },
+        {
+          "id": "N08",
+          "activated": false,
+          "cost_usd": 0.0068,
+          "passed": true
+        },
+        {
+          "id": "N09",
+          "activated": false,
+          "cost_usd": 0.0027,
+          "passed": true
+        },
+        {
+          "id": "N10",
+          "activated": false,
+          "cost_usd": 0.0017,
+          "passed": true
+        },
+        {
+          "id": "N11",
+          "activated": false,
+          "cost_usd": 0.0015,
+          "passed": true
+        },
+        {
+          "id": "N12",
+          "activated": false,
+          "cost_usd": 0.0011,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31T22:44:55-05:00",
+      "model": "haiku",
+      "measures": "activación",
+      "passed": 24,
+      "scored": 25,
+      "results": [
+        {
+          "id": "T01",
+          "activated": true,
+          "cost_usd": 0.0036,
+          "passed": true
+        },
+        {
+          "id": "T02",
+          "activated": true,
+          "cost_usd": 0.0029,
+          "passed": true
+        },
+        {
+          "id": "T03",
+          "activated": true,
+          "cost_usd": 0.0046,
+          "passed": true
+        },
+        {
+          "id": "T04",
+          "activated": true,
+          "cost_usd": 0.0033,
+          "passed": true
+        },
+        {
+          "id": "T05",
+          "activated": true,
+          "cost_usd": 0.003,
+          "passed": true
+        },
+        {
+          "id": "T06",
+          "activated": true,
+          "cost_usd": 0.0029,
+          "passed": true
+        },
+        {
+          "id": "T07",
+          "activated": true,
+          "cost_usd": 0.0025,
+          "passed": true
+        },
+        {
+          "id": "T08",
+          "activated": true,
+          "cost_usd": 0.0029,
+          "passed": true
+        },
+        {
+          "id": "T09",
+          "activated": true,
+          "cost_usd": 0.0033,
+          "passed": true
+        },
+        {
+          "id": "T10",
+          "activated": true,
+          "cost_usd": 0.004,
+          "passed": true
+        },
+        {
+          "id": "T11",
+          "activated": true,
+          "cost_usd": 0.0028,
+          "passed": true
+        },
+        {
+          "id": "T12",
+          "activated": true,
+          "cost_usd": 0.0036,
+          "passed": true
+        },
+        {
+          "id": "T13",
+          "activated": true,
+          "cost_usd": 0.0029,
+          "passed": true
+        },
+        {
+          "id": "N01",
+          "activated": false,
+          "cost_usd": 0.0014,
+          "passed": true
+        },
+        {
+          "id": "N02",
+          "activated": false,
+          "cost_usd": 0.0015,
+          "passed": true
+        },
+        {
+          "id": "N03",
+          "activated": false,
+          "cost_usd": 0.0013,
+          "passed": true
+        },
+        {
+          "id": "N04",
+          "activated": false,
+          "cost_usd": 0.0015,
+          "passed": true
+        },
+        {
+          "id": "N05",
+          "activated": false,
+          "cost_usd": 0.0097,
+          "passed": true
+        },
+        {
+          "id": "N06",
+          "activated": true,
+          "cost_usd": 0.0025,
+          "passed": false
+        },
+        {
+          "id": "N07",
+          "activated": false,
+          "cost_usd": 0.0027,
+          "passed": true
+        },
+        {
+          "id": "N08",
+          "activated": false,
+          "cost_usd": 0.0024,
+          "passed": true
+        },
+        {
+          "id": "N09",
+          "activated": false,
+          "cost_usd": 0.0044,
+          "passed": true
+        },
+        {
+          "id": "N10",
+          "activated": false,
+          "cost_usd": 0.0019,
+          "passed": true
+        },
+        {
+          "id": "N11",
+          "activated": false,
+          "cost_usd": 0.002,
+          "passed": true
+        },
+        {
+          "id": "N12",
+          "activated": false,
+          "cost_usd": 0.0012,
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

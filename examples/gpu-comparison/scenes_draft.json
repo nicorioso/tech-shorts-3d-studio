@@ -1,0 +1,650 @@
+{
+  "schema_version": 1,
+  "fps": 30,
+  "style": "dark-minimal",
+  "scenes": [
+    {
+      "id": "g1",
+      "objective": "Plantear la comparación",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "g8",
+          "generator": "gpu",
+          "position_mm": [
+            0,
+            0,
+            72
+          ],
+          "params": {
+            "label": "8 GB",
+            "fans": 2,
+            "length": 240,
+            "rgb": false
+          }
+        },
+        {
+          "id": "g16",
+          "generator": "gpu",
+          "position_mm": [
+            0,
+            0,
+            -92
+          ],
+          "params": {
+            "label": "16 GB",
+            "fans": 2,
+            "length": 240,
+            "rgb": false
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": -24,
+        "elevation": 10,
+        "moves": [
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 36
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "reveal",
+          "target": "g16",
+          "from": 0.1,
+          "to": 0.4
+        },
+        {
+          "type": "fan_spin",
+          "target": "g8",
+          "from": 0,
+          "to": 1
+        },
+        {
+          "type": "fan_spin",
+          "target": "g16",
+          "from": 0,
+          "to": 1
+        },
+        {
+          "type": "label",
+          "target": "g8",
+          "from": 0.15,
+          "to": 1,
+          "params": {
+            "text": "8 GB",
+            "offset_mm": [
+              0,
+              -20,
+              74
+            ],
+            "size_mm": 20
+          }
+        },
+        {
+          "type": "label",
+          "target": "g16",
+          "from": 0.3,
+          "to": 1,
+          "params": {
+            "text": "16 GB",
+            "offset_mm": [
+              0,
+              -20,
+              74
+            ],
+            "size_mm": 20
+          }
+        }
+      ],
+      "transition_out": {
+        "type": "crossfade",
+        "seconds": 0.3
+      },
+      "acceptance": [
+        "Las dos tarjetas son idénticas salvo la etiqueta",
+        "Ninguna se corta"
+      ],
+      "on_screen_text": [
+        "¿8 GB o 16 GB?"
+      ],
+      "sfx": [
+        "whoosh",
+        "impact"
+      ]
+    },
+    {
+      "id": "g2",
+      "objective": "Mostrar que el chip es el mismo",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "gpu",
+          "generator": "gpu",
+          "position_mm": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "fans": 2,
+            "length": 240,
+            "rgb": false
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": -26,
+        "elevation": 12,
+        "target": "gpu/pcb",
+        "moves": [
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 34
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "move",
+          "target": "gpu/shroud",
+          "from": 0.04,
+          "to": 0.32,
+          "params": {
+            "offset_mm": [
+              0,
+              -30,
+              300
+            ]
+          }
+        },
+        {
+          "type": "move",
+          "target": "gpu/fan_*",
+          "from": 0.04,
+          "to": 0.32,
+          "params": {
+            "offset_mm": [
+              0,
+              -30,
+              300
+            ]
+          }
+        },
+        {
+          "type": "move",
+          "target": "gpu/heatsink",
+          "from": 0.04,
+          "to": 0.32,
+          "params": {
+            "offset_mm": [
+              0,
+              -30,
+              300
+            ]
+          }
+        },
+        {
+          "type": "highlight",
+          "target": "gpu/gpu_chip",
+          "from": 0.34,
+          "to": 1,
+          "params": {
+            "hold": true
+          }
+        }
+      ],
+      "transition_out": {
+        "type": "crossfade",
+        "seconds": 0.3
+      },
+      "acceptance": [
+        "La refrigeración se levanta y deja ver la placa",
+        "El chip iluminado queda visible"
+      ],
+      "style": "tech-cinematic",
+      "on_screen_text": [
+        "32 unidades en ambas",
+        "Mismo motor"
+      ],
+      "sfx": [
+        "whoosh"
+      ]
+    },
+    {
+      "id": "g3",
+      "objective": "Ubicar la memoria de video",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "gpu",
+          "generator": "gpu",
+          "position_mm": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "fans": 2,
+            "length": 240,
+            "rgb": false
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": -34,
+        "elevation": 14,
+        "target": "gpu/pcb",
+        "moves": [
+          {
+            "type": "dolly_in",
+            "from": 0,
+            "to": 1,
+            "factor": 0.86
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "move",
+          "target": "gpu/shroud",
+          "from": 0,
+          "to": 0.02,
+          "params": {
+            "from_offset_mm": [
+              0,
+              0,
+              600
+            ],
+            "offset_mm": [
+              0,
+              0,
+              600
+            ]
+          }
+        },
+        {
+          "type": "move",
+          "target": "gpu/fan_*",
+          "from": 0,
+          "to": 0.02,
+          "params": {
+            "from_offset_mm": [
+              0,
+              0,
+              600
+            ],
+            "offset_mm": [
+              0,
+              0,
+              600
+            ]
+          }
+        },
+        {
+          "type": "move",
+          "target": "gpu/heatsink",
+          "from": 0,
+          "to": 0.02,
+          "params": {
+            "from_offset_mm": [
+              0,
+              0,
+              600
+            ],
+            "offset_mm": [
+              0,
+              0,
+              600
+            ]
+          }
+        },
+        {
+          "type": "highlight",
+          "target": "gpu/vram*",
+          "from": 0.05,
+          "to": 1,
+          "params": {
+            "hold": true
+          }
+        }
+      ],
+      "transition_out": {
+        "type": "cut"
+      },
+      "acceptance": [
+        "Se ven los chips alrededor del procesador gráfico"
+      ],
+      "style": "tech-cinematic",
+      "on_screen_text": [
+        "VRAM"
+      ],
+      "sfx": [
+        "pop"
+      ]
+    },
+    {
+      "id": "g4",
+      "objective": "Separar capacidad de velocidad",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "bars",
+          "generator": "bar_chart",
+          "position_mm": [
+            0,
+            0,
+            0
+          ],
+          "params": {
+            "values": [
+              {
+                "label": "8 GB",
+                "value": 8
+              },
+              {
+                "label": "16 GB",
+                "value": 16
+              }
+            ],
+            "unit": " GB",
+            "data_source": "AMD, fichas oficiales de la RX 9060 XT"
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": -12,
+        "elevation": 8,
+        "moves": [
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 22
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "bar_chart",
+          "target": "bars",
+          "from": 0.05,
+          "to": 0.5
+        }
+      ],
+      "transition_out": {
+        "type": "crossfade",
+        "seconds": 0.3
+      },
+      "acceptance": [
+        "La segunda barra mide el doble",
+        "Se entiende que es capacidad"
+      ],
+      "on_screen_text": [
+        "Capacidad, no velocidad"
+      ],
+      "sfx": [
+        "tick"
+      ]
+    },
+    {
+      "id": "g5",
+      "objective": "Explicar qué ocurre al faltar espacio",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "gpu",
+          "generator": "gpu",
+          "position_mm": [
+            0,
+            0,
+            62
+          ],
+          "params": {
+            "fans": 2,
+            "length": 240,
+            "rgb": false
+          }
+        },
+        {
+          "id": "ram",
+          "generator": "ram",
+          "position_mm": [
+            0,
+            0,
+            -72
+          ]
+        }
+      ],
+      "camera": {
+        "azimuth": -20,
+        "elevation": 10,
+        "moves": [
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 34
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "fan_spin",
+          "target": "gpu",
+          "from": 0,
+          "to": 1
+        },
+        {
+          "type": "data_flow",
+          "targets": [
+            "gpu",
+            "ram"
+          ],
+          "from": 0.02,
+          "to": 1,
+          "params": {
+            "count": 64,
+            "size_mm": 7,
+            "bidirectional": true,
+            "arc_mm": [
+              0,
+              -60,
+              0
+            ]
+          }
+        }
+      ],
+      "transition_out": {
+        "type": "fade_black",
+        "seconds": 0.3
+      },
+      "acceptance": [
+        "Se distinguen la tarjeta y la RAM",
+        "El flujo va y vuelve"
+      ],
+      "conceptual": true,
+      "on_screen_text": [
+        "¿Y si no cabe?",
+        "Ahí se nota"
+      ],
+      "sfx": [
+        "riser",
+        "data"
+      ]
+    },
+    {
+      "id": "g6",
+      "objective": "Recordar que importa todo el equipo",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "desk",
+          "generator": "setup",
+          "position_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "camera": {
+        "azimuth": -26,
+        "elevation": 14,
+        "moves": [
+          {
+            "type": "dolly_in",
+            "from": 0,
+            "to": 1,
+            "factor": 0.84
+          },
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": 34
+          }
+        ]
+      },
+      "animations": [],
+      "transition_out": {
+        "type": "crossfade",
+        "seconds": 0.3
+      },
+      "acceptance": [
+        "Se reconoce un escritorio con monitor"
+      ],
+      "style": "tech-cinematic",
+      "on_screen_text": [
+        "Juegos · resolución · texturas"
+      ],
+      "sfx": [
+        "whoosh_soft"
+      ]
+    },
+    {
+      "id": "g7",
+      "objective": "Cerrar y enlazar con el inicio",
+      "start_frame": 0,
+      "end_frame": 1,
+      "assets": [
+        {
+          "id": "g8",
+          "generator": "gpu",
+          "position_mm": [
+            0,
+            0,
+            72
+          ],
+          "params": {
+            "label": "8 GB",
+            "fans": 2,
+            "length": 240,
+            "rgb": false
+          }
+        },
+        {
+          "id": "g16",
+          "generator": "gpu",
+          "position_mm": [
+            0,
+            0,
+            -92
+          ],
+          "params": {
+            "label": "16 GB",
+            "fans": 2,
+            "length": 240,
+            "rgb": false
+          }
+        }
+      ],
+      "camera": {
+        "azimuth": 26,
+        "elevation": 10,
+        "moves": [
+          {
+            "type": "dolly_out",
+            "from": 0,
+            "to": 1,
+            "factor": 1.1
+          },
+          {
+            "type": "orbit",
+            "from": 0,
+            "to": 1,
+            "degrees": -50
+          }
+        ]
+      },
+      "animations": [
+        {
+          "type": "fan_spin",
+          "target": "g8",
+          "from": 0,
+          "to": 1
+        },
+        {
+          "type": "fan_spin",
+          "target": "g16",
+          "from": 0,
+          "to": 1
+        },
+        {
+          "type": "label",
+          "target": "g8",
+          "from": 0,
+          "to": 1,
+          "params": {
+            "text": "8 GB",
+            "offset_mm": [
+              0,
+              -20,
+              74
+            ],
+            "size_mm": 20
+          }
+        },
+        {
+          "type": "label",
+          "target": "g16",
+          "from": 0,
+          "to": 1,
+          "params": {
+            "text": "16 GB",
+            "offset_mm": [
+              0,
+              -20,
+              74
+            ],
+            "size_mm": 20
+          }
+        }
+      ],
+      "transition_out": {
+        "type": "cut"
+      },
+      "acceptance": [
+        "Plano coherente con el inicio para el bucle"
+      ],
+      "on_screen_text": [
+        "Más espacio, no más potencia"
+      ],
+      "sfx": [
+        "impact"
+      ]
+    }
+  ]
+}

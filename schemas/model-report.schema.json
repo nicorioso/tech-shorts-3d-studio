@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "model-report",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "file",
+    "status",
+    "profile",
+    "summary",
+    "findings"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "file": {
+      "type": "object",
+      "required": [
+        "name",
+        "sha256",
+        "bytes",
+        "format"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "format": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_unchanged": {
+          "type": "boolean"
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "APROBADO",
+        "APROBADO_CON_ADVERTENCIAS",
+        "CORREGIR",
+        "NO_VERIFICABLE"
+      ]
+    },
+    "profile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "blender_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "summary": {
+      "type": "object"
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "animation": {
+      "type": "object"
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "severity",
+          "check_type",
+          "object",
+          "description",
+          "evidence",
+          "impact",
+          "recommendation",
+          "manual_review"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "severity": {
+            "enum": [
+              "INFO",
+              "WARNING",
+              "ERROR",
+              "NOT_CHECKED"
+            ]
+          },
+          "check_type": {
+            "enum": [
+              "deterministic",
+              "heuristic",
+              "manual"
+            ]
+          },
+          "object": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "impact": {
+            "type": "string"
+          },
+          "recommendation": {
+            "type": "string"
+          },
+          "fix_steps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "manual_review": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "security_note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

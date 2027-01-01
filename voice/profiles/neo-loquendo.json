@@ -1,0 +1,38 @@
+{
+  "id": "neo-loquendo",
+  "name": "B · Neo Loquendo",
+  "summary": "Narrador ingenioso, grave y preciso, con un punto sintético y humor seco. Dirección artística prioritaria.",
+  "engine": "qwen3",
+  "model": "qwen3-base",
+  "reference": {
+    "wav": "references/neo-loquendo.wav",
+    "text": "¿Por qué tu computador necesita memoria ram si ya tiene un disco enorme? Porque guardar datos y trabajar con ellos son dos tareas distintas. La ram trabaja. El disco recuerda."
+  },
+  "origin": {
+    "note": "Voz inventada por el modelo a partir de esta descripción; no imita a ninguna persona.",
+    "steps": [
+      "qwen3-voicedesign, lote de 8, semilla 101, toma neo_1",
+      "qwen3-base con esa toma como referencia, lote de 8, semilla 402, toma 1"
+    ],
+    "instruct": "Adult man, about 30, low-pitched baritone voice, clean and slightly warm. Neutral Latin American Spanish accent, as in Mexican or Colombian media, never Castilian: c and z sound like s. Character: a witty AI narrator with a subtle synthetic flavor, very precise and evenly articulated syllables, deadpan dry humor, retro text-to-speech charm but smooth and pleasant. Brisk, lively pace. Delivery: the first sentence is a genuine question whose pitch clearly rises at the very end, stressing 'memoria ram' and 'disco enorme'; the second is a flowing explanation stressing 'guardar', 'trabajar' and 'distintas'; the last two are short punchy statements with falling pitch and clear contrast between them. Very short pauses between sentences, no long silences."
+  },
+  "takes": 3,
+  "seed": 1,
+  "f0_range_hz": [
+    95,
+    140
+  ],
+  "speed": 0.96,
+  "stylize": 0.55,
+  "emphasis_pitch_st": 1.0,
+  "emphasis_db": 1.2,
+  "follow_intent": 0.5,
+  "cadence": {
+    "question_st": 4,
+    "statement_st": -4,
+    "limit_st": 6
+  },
+  "preset": "neo",
+  "f0_anchor_hz": 118,
+  "max_speech_wpm": 192
+}

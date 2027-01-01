@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "title": "DDR6: la próxima memoria será más corta",
+  "hooks": [
+    {
+      "type": "curiosity",
+      "text": "La próxima memoria RAM podría ser mucho más corta que la tuya.",
+      "claims": [
+        "c02"
+      ],
+      "reason": "Cambio visible que se entiende sin contexto."
+    },
+    {
+      "type": "verifiable_fact",
+      "text": "De 133 milímetros a 74: así planean la memoria DDR6.",
+      "claims": [
+        "c02"
+      ],
+      "reason": "Cifra oficial y comparable."
+    },
+    {
+      "type": "debate",
+      "text": "¿Conviene esperar a DDR6? Todavía no hay ni estándar final.",
+      "claims": [
+        "c04"
+      ],
+      "reason": "Duda de compra frecuente."
+    }
+  ],
+  "selected_hook": "La próxima memoria RAM podría ser mucho más corta que la tuya.",
+  "beats": [
+    {
+      "id": "b01",
+      "scene": "n1",
+      "section": "hook",
+      "narration": "La próxima memoria RAM podría ser mucho más corta que la tuya.",
+      "visual": "Un módulo corto junto a uno largo",
+      "camera": "Órbita",
+      "animation": "reveal",
+      "on_screen_text": "DDR6",
+      "emphasis": [
+        "corta"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0
+        },
+        {
+          "name": "impact",
+          "at": 0.9
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b02",
+      "scene": "n2",
+      "section": "problem",
+      "narration": "JEDEC, el grupo que define estos estándares, acaba de mostrar un avance de DDR6.",
+      "visual": "El módulo corto gira",
+      "camera": "Acercamiento",
+      "animation": "turntable",
+      "on_screen_text": "Avance de JEDEC / nov. 2026",
+      "emphasis": [
+        "DDR6"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh_soft",
+          "at": 0
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c01"
+      ]
+    },
+    {
+      "id": "b03",
+      "scene": "n3",
+      "section": "reveal",
+      "narration": "El plan: pasar de 133 milímetros a 74.",
+      "visual": "Los dos módulos alineados con su medida",
+      "camera": "Frontal",
+      "animation": "label",
+      "on_screen_text": "133 mm → 74 mm",
+      "emphasis": [
+        "133",
+        "74"
+      ],
+      "sfx": [
+        {
+          "name": "tick",
+          "at": 0.5
+        },
+        {
+          "name": "tick",
+          "at": 1.4
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c02"
+      ]
+    },
+    {
+      "id": "b04",
+      "scene": "n4",
+      "section": "development",
+      "narration": "En servidores arrancaría en 12.8 gigatransferencias por segundo. DDR5 llega a 9.2.",
+      "visual": "Dos barras con las cifras oficiales",
+      "camera": "Leve giro",
+      "animation": "bar_chart",
+      "on_screen_text": "Más datos / por segundo",
+      "emphasis": [
+        "12.8"
+      ],
+      "sfx": [
+        {
+          "name": "riser",
+          "at": 0
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c03"
+      ]
+    },
+    {
+      "id": "b05",
+      "scene": "n5",
+      "section": "payoff",
+      "narration": "Pero ojo: no es un estándar final, y todo esto puede cambiar.",
+      "visual": "El módulo se separa en piezas",
+      "camera": "Órbita",
+      "animation": "explode",
+      "on_screen_text": "Aún no es final",
+      "emphasis": [
+        "cambiar"
+      ],
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b06",
+      "scene": "n5",
+      "section": "close",
+      "narration": "DDR6 todavía no es una compra. Es un plan.",
+      "visual": "Las piezas quedan suspendidas",
+      "camera": "Órbita",
+      "animation": "explode",
+      "on_screen_text": "",
+      "emphasis": [
+        "plan"
+      ],
+      "sfx": [
+        {
+          "name": "impact",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": [
+        "c04"
+      ]
+    },
+    {
+      "id": "b07",
+      "scene": "n5",
+      "section": "cta",
+      "narration": "¿Tú esperarías?",
+      "visual": "Plano final",
+      "camera": "Órbita",
+      "animation": "",
+      "on_screen_text": "",
+      "emphasis": [],
+      "sfx": [
+        {
+          "name": "pop",
+          "at": 0.1
+        }
+      ],
+      "music": "ambient",
+      "claims": []
+    }
+  ],
+  "editorial_notes": [
+    "Modelo estilizado: JEDEC no ha publicado el aspecto final del módulo; solo se respeta la relación de longitudes.",
+    "Caduca: vuelve a verificar la noticia antes de publicar."
+  ]
+}

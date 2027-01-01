@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "topic": "Hardware de PC",
+  "ideas": [
+    {
+      "id": "i01",
+      "title": "Tu RAM se borra cada noche",
+      "pillar": "funcionamiento",
+      "central_question": "¿Por qué la RAM pierde los datos al apagar?",
+      "audience": "Personas que usan PC sin conocimientos técnicos",
+      "promise": "Entender la diferencia entre RAM y disco",
+      "hook": "Cada vez que apagas el computador, su memoria RAM se borra.",
+      "twist": "No es un defecto: así puede ser tan rápida",
+      "payoff": "Saber cuándo ampliar la RAM y cuándo el disco",
+      "visual_concept": "Chips iluminados que se apagan uno a uno",
+      "resources": [
+        "generador ram",
+        "generador ssd"
+      ],
+      "complexity": "baja",
+      "shelf_life": "Años",
+      "misinformation_risk": "bajo",
+      "scores": {
+        "hook": {
+          "points": 16,
+          "reason": "Afirmación concreta y comprobable"
+        },
+        "curiosity": {
+          "points": 11,
+          "reason": "Abre una duda que se resuelve al final"
+        },
+        "practical_value": {
+          "points": 11,
+          "reason": "Ayuda a decidir una ampliación"
+        },
+        "visual_3d": {
+          "points": 13,
+          "reason": "La luz representa bien los datos"
+        },
+        "clarity": {
+          "points": 9,
+          "reason": "Cabe en una frase"
+        },
+        "interaction": {
+          "points": 7,
+          "reason": "Permite preguntar cuánta RAM tienen"
+        },
+        "differentiation": {
+          "points": 6,
+          "reason": "Tema conocido con un enfoque visual"
+        },
+        "feasibility": {
+          "points": 5,
+          "reason": "Usa generadores existentes"
+        }
+      }
+    }
+  ]
+}
